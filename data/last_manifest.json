@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T03:49:02.443425+00:00",
+  "timestamp": "2026-11-29T20:20:20.137428+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -926,12 +926,12 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 63,
-      "products_no_sizes": 5,
+      "products_found": 62,
+      "products_no_sizes": 6,
       "products_regional": 0,
-      "products_priced": 58,
-      "products_error": 4,
-      "prices_collected": 152,
+      "products_priced": 56,
+      "products_error": 5,
+      "prices_collected": 150,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -1065,9 +1065,6 @@
           "1gal": 45.95,
           "3gal": 59.95
         },
-        "sunshine-blue-blueberry:fast-growing-trees": {
-          "1gal": 34.95
-        },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
         },
@@ -1131,9 +1128,6 @@
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
-        },
-        "pampas-grass:fast-growing-trees": {
-          "3gal": 50.95
         },
         "astilbe:fast-growing-trees": {
           "default": 32.95
@@ -1333,7 +1327,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 711,
+  "total_prices_collected": 709,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2344,9 +2338,6 @@
       "1gal": 45.95,
       "3gal": 59.95
     },
-    "sunshine-blue-blueberry:fast-growing-trees": {
-      "1gal": 34.95
-    },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
     },
@@ -2410,9 +2401,6 @@
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
-    },
-    "pampas-grass:fast-growing-trees": {
-      "3gal": 50.95
     },
     "astilbe:fast-growing-trees": {
       "default": 32.95

@@ -83,7 +83,7 @@
       "what": "a price that moved to a different size label since the previous run"
     },
     "E_cross_page_agreement": {
-      "denominator": 551,
+      "denominator": 546,
       "denominator_floor": 280,
       "denominator_unit": "cross-page price quotes",
       "known_findings": 0,
@@ -94,12 +94,12 @@
     "F_stock_consistency": {
       "counts": {
         "latest_rows": 272,
-        "mobile_price_links": 296,
+        "mobile_price_links": 295,
         "pages": 101,
         "retailer_variant_availability": {
           "fast-growing-trees": {
             "False": 1,
-            "None": 8,
+            "None": 7,
             "True": 136
           },
           "great-garden-plants": {
@@ -110,8 +110,8 @@
             "True": 107
           },
           "planting-tree": {
-            "False": 190,
-            "True": 122
+            "False": 193,
+            "True": 119
           },
           "proven-winners-direct": {
             "False": 7,
@@ -126,9 +126,9 @@
           }
         },
         "retailers_all_unknown_stock": [],
-        "schema_instock_pages": 94,
-        "sold_out_price_cells": 281,
-        "sold_out_rows": 74,
+        "schema_instock_pages": 93,
+        "sold_out_price_cells": 284,
+        "sold_out_rows": 78,
         "table_rows": 272
       },
       "denominator": 272,
@@ -141,11 +141,11 @@
     }
   },
   "freshness": {
-    "cutoff": "2026-11-27T03:49:02.441777+00:00",
+    "cutoff": "2026-11-27T20:20:20.136268+00:00",
     "fresh_window_hours": 48,
     "future_retailers": [],
     "future_rows": [],
-    "newest_row": "2026-11-29T03:49:02.441777+00:00",
+    "newest_row": "2026-11-29T20:20:20.136268+00:00",
     "pairs_fresh": 272,
     "pairs_stale": 10,
     "pairs_total": 282,
@@ -183,59 +183,59 @@
     "stale_at_reporting_retailers": 10,
     "stalest": [
       {
-        "hours": 5619.9,
+        "hours": 5636.5,
         "plant": "sunny-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5507.2,
+        "hours": 5523.7,
         "plant": "hameln-dwarf-fountain-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5076.8,
+        "hours": 5093.3,
         "plant": "miscanthus-morning-light",
         "retailer": "planting-tree"
       },
       {
-        "hours": 3660.3,
+        "hours": 3676.8,
         "plant": "bleeding-heart",
         "retailer": "proven-winners-direct"
       },
       {
-        "hours": 2415.8,
+        "hours": 2432.4,
         "plant": "encore-azalea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 2415.3,
+        "hours": 2431.8,
         "plant": "encore-azalea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 1932.3,
+        "hours": 1948.9,
         "plant": "fire-light-hydrangea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1394.2,
+        "hours": 1410.7,
         "plant": "sunny-knock-out-rose",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1274.5,
+        "hours": 1291.0,
         "plant": "sweetbay-magnolia",
         "retailer": "nature-hills"
       },
       {
-        "hours": 624.0,
+        "hours": 640.5,
         "plant": "nandina-heavenly-bamboo",
         "retailer": "planting-tree"
       }
     ],
     "undated_rows": 0
   },
-  "generated": "2026-11-29T03:53:18.348159+00:00",
+  "generated": "2026-11-29T20:24:35.118313+00:00",
   "notices": [
     "10 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below",
     "B_two_nursery_pairs: 3 new lead(s) for the weekly digest"
