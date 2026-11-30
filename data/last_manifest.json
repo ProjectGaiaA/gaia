@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T20:20:20.137428+00:00",
+  "timestamp": "2026-11-30T04:13:06.110326+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -931,7 +931,7 @@
       "products_regional": 0,
       "products_priced": 56,
       "products_error": 5,
-      "prices_collected": 150,
+      "prices_collected": 149,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -1139,7 +1139,6 @@
           "default": 27.95
         },
         "october-glory-maple:fast-growing-trees": {
-          "3-4ft": 63.95,
           "6-7ft": 116.95
         },
         "heritage-river-birch:fast-growing-trees": {
@@ -1327,7 +1326,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 709,
+  "total_prices_collected": 708,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2412,7 +2411,6 @@
       "default": 27.95
     },
     "october-glory-maple:fast-growing-trees": {
-      "3-4ft": 63.95,
       "6-7ft": 116.95
     },
     "heritage-river-birch:fast-growing-trees": {
