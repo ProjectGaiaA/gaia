@@ -1,7 +1,5 @@
 {
-  "alarms": [
-    "C_within_retailer_inversion: 7 new findings in one run (>= 5) \u2014 that many at once is a regression, not drift"
-  ],
+  "alarms": [],
   "audit": "nightly_offline",
   "audits": {
     "A_cross_retailer": {
@@ -14,63 +12,25 @@
       "what": "same plant+size at 3+ nurseries, >=2.5x off the median of the others"
     },
     "B_two_nursery_pairs": {
-      "denominator": 142,
+      "denominator": 143,
       "denominator_floor": 70,
       "denominator_unit": "two-nursery tiers",
       "known_findings": 0,
-      "new_findings": [
-        {
-          "detail": "blue-fescue-elijah-blue 1gal: fast-growing-trees $48.95 vs nature-hills $17.74 (2.8x apart)",
-          "id": "B|blue-fescue-elijah-blue|1gal|fast-growing-trees|nature-hills"
-        },
-        {
-          "detail": "little-lime-hydrangea 1gal: nature-hills $30.05 vs planting-tree $88.95 (3.0x apart)",
-          "id": "B|little-lime-hydrangea|1gal|nature-hills|planting-tree"
-        }
-      ],
-      "total_findings": 2,
+      "new_findings": [],
+      "total_findings": 0,
       "what": "same plant+size at exactly 2 nurseries, >=2.5x apart"
     },
     "C_within_retailer_inversion": {
-      "denominator": 175,
+      "denominator": 178,
       "denominator_floor": 90,
       "denominator_unit": "adjacent container pairs",
       "known_findings": 7,
-      "new_findings": [
-        {
-          "detail": "bloomstruck-hydrangea at nature-hills: 2gal $40.36 is cheaper than 1gal $44.99",
-          "id": "C|bloomstruck-hydrangea|nature-hills|1gal|2gal"
-        },
-        {
-          "detail": "blue-fescue-elijah-blue at nature-hills: 1gal $17.74 is cheaper than quart $19.99",
-          "id": "C|blue-fescue-elijah-blue|nature-hills|quart|1gal"
-        },
-        {
-          "detail": "catmint-walkers-low at nature-hills: 1gal $16.90 is cheaper than quart $19.99",
-          "id": "C|catmint-walkers-low|nature-hills|quart|1gal"
-        },
-        {
-          "detail": "double-knock-out-rose at nature-hills: 1gal $22.28 is cheaper than quart $24.99",
-          "id": "C|double-knock-out-rose|nature-hills|quart|1gal"
-        },
-        {
-          "detail": "duke-blueberry at nature-hills: 3gal $63.29 is cheaper than 2gal $78.09",
-          "id": "C|duke-blueberry|nature-hills|2gal|3gal"
-        },
-        {
-          "detail": "hameln-dwarf-fountain-grass at nature-hills: 1gal $17.48 is cheaper than quart $19.99",
-          "id": "C|hameln-dwarf-fountain-grass|nature-hills|quart|1gal"
-        },
-        {
-          "detail": "miss-kim-lilac at nature-hills: 3gal $32.41 is cheaper than 2gal $53.80",
-          "id": "C|miss-kim-lilac|nature-hills|2gal|3gal"
-        }
-      ],
-      "total_findings": 14,
+      "new_findings": [],
+      "total_findings": 7,
       "what": "larger container >10% cheaper than the next smaller one"
     },
     "D_snapshot_value_diff": {
-      "denominator": 231,
+      "denominator": 232,
       "denominator_floor": 120,
       "denominator_unit": "plant-retailer rows with a previous run to compare",
       "known_findings": 0,
@@ -89,13 +49,13 @@
     },
     "F_stock_consistency": {
       "counts": {
-        "latest_rows": 272,
-        "mobile_price_links": 288,
+        "latest_rows": 271,
+        "mobile_price_links": 289,
         "pages": 101,
         "retailer_variant_availability": {
           "fast-growing-trees": {
             "False": 1,
-            "None": 36,
+            "None": 38,
             "True": 102
           },
           "great-garden-plants": {
@@ -137,18 +97,18 @@
     }
   },
   "freshness": {
-    "cutoff": "2026-11-29T01:14:09.509340+00:00",
+    "cutoff": "2026-11-29T11:24:31.030024+00:00",
     "fresh_window_hours": 48,
     "future_retailers": [],
     "future_rows": [],
-    "newest_row": "2026-12-01T01:14:09.509340+00:00",
-    "pairs_fresh": 272,
-    "pairs_stale": 10,
+    "newest_row": "2026-12-01T11:24:31.030024+00:00",
+    "pairs_fresh": 271,
+    "pairs_stale": 11,
     "pairs_total": 282,
     "per_retailer": {
       "fast-growing-trees": {
-        "fresh": 63,
-        "stale": 3
+        "fresh": 62,
+        "stale": 4
       },
       "great-garden-plants": {
         "fresh": 6,
@@ -176,65 +136,69 @@
       }
     },
     "retailers_with_no_fresh_row": [],
-    "stale_at_reporting_retailers": 10,
+    "stale_at_reporting_retailers": 11,
     "stalest": [
       {
-        "hours": 5665.4,
+        "hours": 5675.5,
         "plant": "sunny-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5552.6,
+        "hours": 5562.7,
         "plant": "hameln-dwarf-fountain-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5122.2,
+        "hours": 5132.4,
         "plant": "miscanthus-morning-light",
         "retailer": "planting-tree"
       },
       {
-        "hours": 3705.7,
+        "hours": 3715.9,
         "plant": "bleeding-heart",
         "retailer": "proven-winners-direct"
       },
       {
-        "hours": 2461.3,
+        "hours": 2471.4,
         "plant": "encore-azalea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 2460.7,
+        "hours": 2470.9,
         "plant": "encore-azalea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 1977.8,
+        "hours": 1987.9,
         "plant": "fire-light-hydrangea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1439.6,
+        "hours": 1449.8,
         "plant": "sunny-knock-out-rose",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1319.9,
+        "hours": 1330.1,
         "plant": "sweetbay-magnolia",
         "retailer": "nature-hills"
       },
       {
-        "hours": 669.4,
+        "hours": 679.6,
         "plant": "nandina-heavenly-bamboo",
         "retailer": "planting-tree"
+      },
+      {
+        "hours": 55.8,
+        "plant": "pampas-grass",
+        "retailer": "fast-growing-trees"
       }
     ],
     "undated_rows": 0
   },
-  "generated": "2026-12-01T01:18:27.390859+00:00",
+  "generated": "2026-12-01T11:29:04.591361+00:00",
   "notices": [
-    "10 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below",
-    "B_two_nursery_pairs: 2 new lead(s) for the weekly digest"
+    "11 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below"
   ],
   "thresholds": {
     "A_ratio": 2.5,
