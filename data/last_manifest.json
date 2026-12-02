@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T11:24:31.031439+00:00",
+  "timestamp": "2026-12-02T09:46:38.139904+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -11,22 +11,7 @@
       "products_priced": 77,
       "products_error": 1,
       "prices_collected": 147,
-      "anomalies": [
-        "ANOMALY: bloomstruck-hydrangea at nature-hills tier=2gal: $40.36 -> $67.27 (67% change)",
-        "ANOMALY: bloomstruck-hydrangea at nature-hills tier=3gal: $45.01 -> $75.01 (67% change)",
-        "ANOMALY: summer-crush-hydrangea at nature-hills tier=2gal: $39.80 -> $66.33 (67% change)",
-        "ANOMALY: summer-crush-hydrangea at nature-hills tier=3gal: $46.19 -> $76.98 (67% change)",
-        "ANOMALY: incrediball-hydrangea at nature-hills tier=1gal: $28.97 -> $48.29 (67% change)",
-        "ANOMALY: incrediball-hydrangea at nature-hills tier=3gal: $50.75 -> $84.58 (67% change)",
-        "ANOMALY: double-knock-out-rose at nature-hills tier=1gal: $22.28 -> $37.13 (67% change)",
-        "ANOMALY: double-knock-out-rose at nature-hills tier=2gal: $32.47 -> $54.11 (67% change)",
-        "ANOMALY: white-knock-out-rose at nature-hills tier=3gal: $43.25 -> $72.09 (67% change)",
-        "ANOMALY: nova-zembla-rhododendron at nature-hills tier=1gal: $23.98 -> $39.96 (67% change)",
-        "ANOMALY: miss-kim-lilac at nature-hills tier=3gal: $32.41 -> $81.03 (150% change)",
-        "ANOMALY: hameln-dwarf-fountain-grass at nature-hills tier=1gal: $17.48 -> $29.14 (67% change)",
-        "ANOMALY: blue-fescue-elijah-blue at nature-hills tier=1gal: $17.74 -> $29.57 (67% change)",
-        "ANOMALY: catmint-walkers-low at nature-hills tier=1gal: $16.90 -> $28.17 (67% change)"
-      ],
+      "anomalies": [],
       "price_records": {
         "limelight-hydrangea:nature-hills": {
           "quart": 26.99
@@ -73,7 +58,7 @@
         },
         "fuji-apple-tree:nature-hills": {
           "2gal": 104.99,
-          "3gal": 128.25
+          "3gal": 139.99
         },
         "emerald-green-arborvitae:nature-hills": {
           "quart": 19.99,
@@ -943,7 +928,7 @@
       "products_regional": 0,
       "products_priced": 54,
       "products_error": 13,
-      "prices_collected": 144,
+      "prices_collected": 145,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -954,8 +939,7 @@
         },
         "endless-summer-hydrangea:fast-growing-trees": {
           "1gal": 32.95,
-          "2gal": 54.95,
-          "3gal": 93.95
+          "2gal": 54.95
         },
         "summer-crush-hydrangea:fast-growing-trees": {
           "3gal": 77.95
@@ -1030,6 +1014,7 @@
           "7gal": 223.95
         },
         "nellie-stevens-holly:fast-growing-trees": {
+          "quart": 15.95,
           "1gal": 25.95,
           "3gal": 51.95,
           "5gal": 89.95,
@@ -1062,7 +1047,6 @@
         },
         "double-knock-out-rose:fast-growing-trees": {
           "1gal": 25.95,
-          "2gal": 40.95,
           "3gal": 58.95
         },
         "coral-knock-out-rose:fast-growing-trees": {
@@ -1139,7 +1123,7 @@
           "default": 27.95
         },
         "catmint-walkers-low:fast-growing-trees": {
-          "1gal": 26.95
+          "quart": 13.95
         },
         "october-glory-maple:fast-growing-trees": {
           "6-7ft": 116.95
@@ -1188,7 +1172,9 @@
         },
         "santa-rosa-plum:fast-growing-trees": {
           "3-4ft": 105.95,
-          "4-5ft": 90.95
+          "4-5ft": 90.95,
+          "5-6ft": 130.95,
+          "6-7ft": 160.95
         },
         "dwarf-cavendish-banana:fast-growing-trees": {
           "6-inch": 40.95,
@@ -1214,19 +1200,19 @@
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:proven-winners-direct": {
-          "1gal": 32.24,
-          "quart": 17.24
+          "1gal": 34.39,
+          "quart": 18.39
         },
         "incrediball-hydrangea:proven-winners-direct": {
           "quart": 22.99
         },
         "astilbe:proven-winners-direct": {
-          "quart": 20.99,
-          "1gal": 37.99
+          "1gal": 37.99,
+          "quart": 20.99
         },
         "heuchera-coral-bells:proven-winners-direct": {
-          "quart": 20.99,
-          "0-65-gallon": 24.74
+          "0-65-gallon": 26.39,
+          "quart": 20.99
         },
         "bee-balm:proven-winners-direct": {
           "0-65-gallon": 32.99
@@ -1236,10 +1222,10 @@
           "quart": 20.99
         },
         "rose-of-sharon:proven-winners-direct": {
-          "quart": 17.24
+          "quart": 18.39
         },
         "wine-and-roses-weigela:proven-winners-direct": {
-          "quart": 17.24
+          "quart": 18.39
         }
       },
       "health": "degraded"
@@ -1285,13 +1271,14 @@
       "products_expected": 8,
       "products_found": 8,
       "products_error": 0,
-      "prices_collected": 21,
+      "prices_collected": 22,
       "anomalies": [],
       "price_records": {
         "honeycrisp-apple-tree:stark-bros": {
           "dwarf-ez-start": 74.99,
           "dwarf": 39.99,
           "supreme": 49.99,
+          "semi-dwarf-ez-start": 64.99,
           "semi-dwarf": 49.99
         },
         "bing-cherry-tree:stark-bros": {
@@ -1329,24 +1316,9 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 702,
-  "total_anomalies": 14,
-  "anomalies": [
-    "ANOMALY: bloomstruck-hydrangea at nature-hills tier=2gal: $40.36 -> $67.27 (67% change)",
-    "ANOMALY: bloomstruck-hydrangea at nature-hills tier=3gal: $45.01 -> $75.01 (67% change)",
-    "ANOMALY: summer-crush-hydrangea at nature-hills tier=2gal: $39.80 -> $66.33 (67% change)",
-    "ANOMALY: summer-crush-hydrangea at nature-hills tier=3gal: $46.19 -> $76.98 (67% change)",
-    "ANOMALY: incrediball-hydrangea at nature-hills tier=1gal: $28.97 -> $48.29 (67% change)",
-    "ANOMALY: incrediball-hydrangea at nature-hills tier=3gal: $50.75 -> $84.58 (67% change)",
-    "ANOMALY: double-knock-out-rose at nature-hills tier=1gal: $22.28 -> $37.13 (67% change)",
-    "ANOMALY: double-knock-out-rose at nature-hills tier=2gal: $32.47 -> $54.11 (67% change)",
-    "ANOMALY: white-knock-out-rose at nature-hills tier=3gal: $43.25 -> $72.09 (67% change)",
-    "ANOMALY: nova-zembla-rhododendron at nature-hills tier=1gal: $23.98 -> $39.96 (67% change)",
-    "ANOMALY: miss-kim-lilac at nature-hills tier=3gal: $32.41 -> $81.03 (150% change)",
-    "ANOMALY: hameln-dwarf-fountain-grass at nature-hills tier=1gal: $17.48 -> $29.14 (67% change)",
-    "ANOMALY: blue-fescue-elijah-blue at nature-hills tier=1gal: $17.74 -> $29.57 (67% change)",
-    "ANOMALY: catmint-walkers-low at nature-hills tier=1gal: $16.90 -> $28.17 (67% change)"
-  ],
+  "total_prices_collected": 704,
+  "total_anomalies": 0,
+  "anomalies": [],
   "prices": {
     "limelight-hydrangea:nature-hills": {
       "quart": 26.99
@@ -1393,7 +1365,7 @@
     },
     "fuji-apple-tree:nature-hills": {
       "2gal": 104.99,
-      "3gal": 128.25
+      "3gal": 139.99
     },
     "emerald-green-arborvitae:nature-hills": {
       "quart": 19.99,
@@ -2229,8 +2201,7 @@
     },
     "endless-summer-hydrangea:fast-growing-trees": {
       "1gal": 32.95,
-      "2gal": 54.95,
-      "3gal": 93.95
+      "2gal": 54.95
     },
     "summer-crush-hydrangea:fast-growing-trees": {
       "3gal": 77.95
@@ -2305,6 +2276,7 @@
       "7gal": 223.95
     },
     "nellie-stevens-holly:fast-growing-trees": {
+      "quart": 15.95,
       "1gal": 25.95,
       "3gal": 51.95,
       "5gal": 89.95,
@@ -2337,7 +2309,6 @@
     },
     "double-knock-out-rose:fast-growing-trees": {
       "1gal": 25.95,
-      "2gal": 40.95,
       "3gal": 58.95
     },
     "coral-knock-out-rose:fast-growing-trees": {
@@ -2414,7 +2385,7 @@
       "default": 27.95
     },
     "catmint-walkers-low:fast-growing-trees": {
-      "1gal": 26.95
+      "quart": 13.95
     },
     "october-glory-maple:fast-growing-trees": {
       "6-7ft": 116.95
@@ -2463,7 +2434,9 @@
     },
     "santa-rosa-plum:fast-growing-trees": {
       "3-4ft": 105.95,
-      "4-5ft": 90.95
+      "4-5ft": 90.95,
+      "5-6ft": 130.95,
+      "6-7ft": 160.95
     },
     "dwarf-cavendish-banana:fast-growing-trees": {
       "6-inch": 40.95,
@@ -2474,19 +2447,19 @@
       "3-4ft": 119.95
     },
     "limelight-hydrangea:proven-winners-direct": {
-      "1gal": 32.24,
-      "quart": 17.24
+      "1gal": 34.39,
+      "quart": 18.39
     },
     "incrediball-hydrangea:proven-winners-direct": {
       "quart": 22.99
     },
     "astilbe:proven-winners-direct": {
-      "quart": 20.99,
-      "1gal": 37.99
+      "1gal": 37.99,
+      "quart": 20.99
     },
     "heuchera-coral-bells:proven-winners-direct": {
-      "quart": 20.99,
-      "0-65-gallon": 24.74
+      "0-65-gallon": 26.39,
+      "quart": 20.99
     },
     "bee-balm:proven-winners-direct": {
       "0-65-gallon": 32.99
@@ -2496,10 +2469,10 @@
       "quart": 20.99
     },
     "rose-of-sharon:proven-winners-direct": {
-      "quart": 17.24
+      "quart": 18.39
     },
     "wine-and-roses-weigela:proven-winners-direct": {
-      "quart": 17.24
+      "quart": 18.39
     },
     "limelight-hydrangea:great-garden-plants": {
       "quart": 23.99,
@@ -2525,6 +2498,7 @@
       "dwarf-ez-start": 74.99,
       "dwarf": 39.99,
       "supreme": 49.99,
+      "semi-dwarf-ez-start": 64.99,
       "semi-dwarf": 49.99
     },
     "bing-cherry-tree:stark-bros": {
