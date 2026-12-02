@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T09:46:38.139904+00:00",
+  "timestamp": "2026-12-02T18:19:30.276480+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -924,11 +924,11 @@
       "status": "completed",
       "products_expected": 67,
       "products_found": 54,
-      "products_no_sizes": 0,
-      "products_regional": 0,
-      "products_priced": 54,
+      "products_no_sizes": 24,
+      "products_regional": 24,
+      "products_priced": 30,
       "products_error": 13,
-      "prices_collected": 145,
+      "prices_collected": 53,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -939,7 +939,8 @@
         },
         "endless-summer-hydrangea:fast-growing-trees": {
           "1gal": 32.95,
-          "2gal": 54.95
+          "2gal": 54.95,
+          "3gal": 93.95
         },
         "summer-crush-hydrangea:fast-growing-trees": {
           "3gal": 77.95
@@ -949,62 +950,6 @@
         },
         "incrediball-hydrangea:fast-growing-trees": {
           "quart": 56.95
-        },
-        "honeycrisp-apple-tree:fast-growing-trees": {
-          "2-3ft": 86.95,
-          "3-4ft": 106.95,
-          "4-5ft": 134.95,
-          "6-7ft": 190.95
-        },
-        "meyer-lemon-tree:fast-growing-trees": {
-          "1-2ft": 64.95,
-          "2-3ft": 98.95,
-          "3-4ft": 141.95,
-          "4-5ft": 199.95
-        },
-        "fuji-apple-tree:fast-growing-trees": {
-          "2-3ft": 83.95,
-          "3-4ft": 92.95,
-          "4-5ft": 118.95,
-          "5-6ft": 114.95,
-          "6-7ft": 178.95
-        },
-        "bing-cherry-tree:fast-growing-trees": {
-          "1-2ft": 49.95,
-          "2-3ft": 65.95,
-          "3-4ft": 89.95,
-          "4-5ft": 109.95,
-          "5-6ft": 129.95,
-          "6-7ft": 214.95
-        },
-        "stella-cherry-tree:fast-growing-trees": {
-          "1-2ft": 54.95,
-          "2-3ft": 87.95
-        },
-        "emerald-green-arborvitae:fast-growing-trees": {
-          "1-2ft": 21.95,
-          "2-3ft": 43.95,
-          "3-4ft": 82.95,
-          "4-5ft": 152.95,
-          "5-6ft": 254.95,
-          "6-7ft": 281.95,
-          "6-7ft-jumbo": 602.95
-        },
-        "green-giant-arborvitae:fast-growing-trees": {
-          "1-2ft": 19.95,
-          "2-3ft": 37.95,
-          "3-4ft": 69.95,
-          "4-5ft": 130.95,
-          "5-6ft": 225.95,
-          "6-7ft": 382.95,
-          "6-7ft-jumbo": 549.95
-        },
-        "leyland-cypress:fast-growing-trees": {
-          "1-2ft": 23.95,
-          "2-3ft": 43.95,
-          "3-4ft": 87.95,
-          "4-5ft": 147.95,
-          "5-6ft": 223.95
         },
         "skip-laurel:fast-growing-trees": {
           "1gal": 32.95,
@@ -1019,31 +964,6 @@
           "3gal": 51.95,
           "5gal": 89.95,
           "7gal": 169.95
-        },
-        "bloodgood-japanese-maple:fast-growing-trees": {
-          "1-2ft": 53.95,
-          "2-3ft": 75.95,
-          "4-5ft": 132.95,
-          "5-6ft": 152.95
-        },
-        "coral-bark-japanese-maple:fast-growing-trees": {
-          "3-4ft": 104.95,
-          "4-5ft": 118.95,
-          "5-6ft": 164.95,
-          "6-7ft": 201.95
-        },
-        "crimson-queen-japanese-maple:fast-growing-trees": {
-          "1-2ft": 61.95,
-          "2-3ft": 75.95
-        },
-        "emperor-japanese-maple:fast-growing-trees": {
-          "1-2ft": 48.95,
-          "3-4ft": 81.95,
-          "4-5ft": 99.95
-        },
-        "tamukeyama-japanese-maple:fast-growing-trees": {
-          "2-3ft": 55.95,
-          "3-4ft": 78.95
         },
         "double-knock-out-rose:fast-growing-trees": {
           "1gal": 25.95,
@@ -1063,24 +983,6 @@
         },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
-        },
-        "kousa-dogwood:fast-growing-trees": {
-          "2-3ft": 87.95,
-          "3-4ft": 97.95,
-          "4-5ft": 93.95,
-          "5-6ft": 189.95,
-          "6-7ft": 239.95
-        },
-        "eastern-redbud:fast-growing-trees": {
-          "2-3ft": 69.95,
-          "3-4ft": 84.95,
-          "4-5ft": 98.95,
-          "5-6ft": 125.95,
-          "6-7ft": 179.95
-        },
-        "forest-pansy-redbud:fast-growing-trees": {
-          "5-6ft": 187.95,
-          "6-7ft": 217.95
         },
         "crape-myrtle:fast-growing-trees": {
           "3-4ft-multistem": 105.95,
@@ -1125,40 +1027,12 @@
         "catmint-walkers-low:fast-growing-trees": {
           "quart": 13.95
         },
-        "october-glory-maple:fast-growing-trees": {
-          "6-7ft": 116.95
-        },
-        "heritage-river-birch:fast-growing-trees": {
-          "3-4ft-multistem": 83.95,
-          "4-5ft-multistem": 103.95,
-          "5-6ft-multistem": 119.95,
-          "6-7ft": 148.95
-        },
-        "red-sunset-maple:fast-growing-trees": {
-          "3-4ft": 82.95,
-          "4-5ft": 100.95,
-          "5-6ft": 125.95,
-          "6-7ft": 176.95
-        },
-        "sweetbay-magnolia:fast-growing-trees": {
-          "2-3ft": 59.95,
-          "3-4ft": 79.95,
-          "4-5ft": 104.95,
-          "5-6ft": 135.95
-        },
-        "rose-of-sharon:fast-growing-trees": {
-          "6-7ft": 211.95
-        },
         "wine-and-roses-weigela:fast-growing-trees": {
           "1gal": 39.95
         },
         "gardenia-frost-proof:fast-growing-trees": {
           "1gal": 23.95,
           "3gal": 45.95
-        },
-        "dwarf-alberta-spruce:fast-growing-trees": {
-          "1-2ft": 35.95,
-          "2-3ft": 53.95
         },
         "autumn-royalty-encore-azalea:fast-growing-trees": {
           "1gal": 34.95,
@@ -1169,23 +1043,9 @@
         },
         "autumn-angel-encore-azalea:fast-growing-trees": {
           "3gal": 60.95
-        },
-        "santa-rosa-plum:fast-growing-trees": {
-          "3-4ft": 105.95,
-          "4-5ft": 90.95,
-          "5-6ft": 130.95,
-          "6-7ft": 160.95
-        },
-        "dwarf-cavendish-banana:fast-growing-trees": {
-          "6-inch": 40.95,
-          "3gal": 80.95,
-          "5gal": 122.95,
-          "1-2ft": 42.95,
-          "2-3ft": 79.95,
-          "3-4ft": 119.95
         }
       },
-      "health": "healthy"
+      "health": "degraded"
     },
     {
       "retailer_id": "proven-winners-direct",
@@ -1316,7 +1176,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 704,
+  "total_prices_collected": 612,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2201,7 +2061,8 @@
     },
     "endless-summer-hydrangea:fast-growing-trees": {
       "1gal": 32.95,
-      "2gal": 54.95
+      "2gal": 54.95,
+      "3gal": 93.95
     },
     "summer-crush-hydrangea:fast-growing-trees": {
       "3gal": 77.95
@@ -2211,62 +2072,6 @@
     },
     "incrediball-hydrangea:fast-growing-trees": {
       "quart": 56.95
-    },
-    "honeycrisp-apple-tree:fast-growing-trees": {
-      "2-3ft": 86.95,
-      "3-4ft": 106.95,
-      "4-5ft": 134.95,
-      "6-7ft": 190.95
-    },
-    "meyer-lemon-tree:fast-growing-trees": {
-      "1-2ft": 64.95,
-      "2-3ft": 98.95,
-      "3-4ft": 141.95,
-      "4-5ft": 199.95
-    },
-    "fuji-apple-tree:fast-growing-trees": {
-      "2-3ft": 83.95,
-      "3-4ft": 92.95,
-      "4-5ft": 118.95,
-      "5-6ft": 114.95,
-      "6-7ft": 178.95
-    },
-    "bing-cherry-tree:fast-growing-trees": {
-      "1-2ft": 49.95,
-      "2-3ft": 65.95,
-      "3-4ft": 89.95,
-      "4-5ft": 109.95,
-      "5-6ft": 129.95,
-      "6-7ft": 214.95
-    },
-    "stella-cherry-tree:fast-growing-trees": {
-      "1-2ft": 54.95,
-      "2-3ft": 87.95
-    },
-    "emerald-green-arborvitae:fast-growing-trees": {
-      "1-2ft": 21.95,
-      "2-3ft": 43.95,
-      "3-4ft": 82.95,
-      "4-5ft": 152.95,
-      "5-6ft": 254.95,
-      "6-7ft": 281.95,
-      "6-7ft-jumbo": 602.95
-    },
-    "green-giant-arborvitae:fast-growing-trees": {
-      "1-2ft": 19.95,
-      "2-3ft": 37.95,
-      "3-4ft": 69.95,
-      "4-5ft": 130.95,
-      "5-6ft": 225.95,
-      "6-7ft": 382.95,
-      "6-7ft-jumbo": 549.95
-    },
-    "leyland-cypress:fast-growing-trees": {
-      "1-2ft": 23.95,
-      "2-3ft": 43.95,
-      "3-4ft": 87.95,
-      "4-5ft": 147.95,
-      "5-6ft": 223.95
     },
     "skip-laurel:fast-growing-trees": {
       "1gal": 32.95,
@@ -2281,31 +2086,6 @@
       "3gal": 51.95,
       "5gal": 89.95,
       "7gal": 169.95
-    },
-    "bloodgood-japanese-maple:fast-growing-trees": {
-      "1-2ft": 53.95,
-      "2-3ft": 75.95,
-      "4-5ft": 132.95,
-      "5-6ft": 152.95
-    },
-    "coral-bark-japanese-maple:fast-growing-trees": {
-      "3-4ft": 104.95,
-      "4-5ft": 118.95,
-      "5-6ft": 164.95,
-      "6-7ft": 201.95
-    },
-    "crimson-queen-japanese-maple:fast-growing-trees": {
-      "1-2ft": 61.95,
-      "2-3ft": 75.95
-    },
-    "emperor-japanese-maple:fast-growing-trees": {
-      "1-2ft": 48.95,
-      "3-4ft": 81.95,
-      "4-5ft": 99.95
-    },
-    "tamukeyama-japanese-maple:fast-growing-trees": {
-      "2-3ft": 55.95,
-      "3-4ft": 78.95
     },
     "double-knock-out-rose:fast-growing-trees": {
       "1gal": 25.95,
@@ -2325,24 +2105,6 @@
     },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
-    },
-    "kousa-dogwood:fast-growing-trees": {
-      "2-3ft": 87.95,
-      "3-4ft": 97.95,
-      "4-5ft": 93.95,
-      "5-6ft": 189.95,
-      "6-7ft": 239.95
-    },
-    "eastern-redbud:fast-growing-trees": {
-      "2-3ft": 69.95,
-      "3-4ft": 84.95,
-      "4-5ft": 98.95,
-      "5-6ft": 125.95,
-      "6-7ft": 179.95
-    },
-    "forest-pansy-redbud:fast-growing-trees": {
-      "5-6ft": 187.95,
-      "6-7ft": 217.95
     },
     "crape-myrtle:fast-growing-trees": {
       "3-4ft-multistem": 105.95,
@@ -2387,40 +2149,12 @@
     "catmint-walkers-low:fast-growing-trees": {
       "quart": 13.95
     },
-    "october-glory-maple:fast-growing-trees": {
-      "6-7ft": 116.95
-    },
-    "heritage-river-birch:fast-growing-trees": {
-      "3-4ft-multistem": 83.95,
-      "4-5ft-multistem": 103.95,
-      "5-6ft-multistem": 119.95,
-      "6-7ft": 148.95
-    },
-    "red-sunset-maple:fast-growing-trees": {
-      "3-4ft": 82.95,
-      "4-5ft": 100.95,
-      "5-6ft": 125.95,
-      "6-7ft": 176.95
-    },
-    "sweetbay-magnolia:fast-growing-trees": {
-      "2-3ft": 59.95,
-      "3-4ft": 79.95,
-      "4-5ft": 104.95,
-      "5-6ft": 135.95
-    },
-    "rose-of-sharon:fast-growing-trees": {
-      "6-7ft": 211.95
-    },
     "wine-and-roses-weigela:fast-growing-trees": {
       "1gal": 39.95
     },
     "gardenia-frost-proof:fast-growing-trees": {
       "1gal": 23.95,
       "3gal": 45.95
-    },
-    "dwarf-alberta-spruce:fast-growing-trees": {
-      "1-2ft": 35.95,
-      "2-3ft": 53.95
     },
     "autumn-royalty-encore-azalea:fast-growing-trees": {
       "1gal": 34.95,
@@ -2431,20 +2165,6 @@
     },
     "autumn-angel-encore-azalea:fast-growing-trees": {
       "3gal": 60.95
-    },
-    "santa-rosa-plum:fast-growing-trees": {
-      "3-4ft": 105.95,
-      "4-5ft": 90.95,
-      "5-6ft": 130.95,
-      "6-7ft": 160.95
-    },
-    "dwarf-cavendish-banana:fast-growing-trees": {
-      "6-inch": 40.95,
-      "3gal": 80.95,
-      "5gal": 122.95,
-      "1-2ft": 42.95,
-      "2-3ft": 79.95,
-      "3-4ft": 119.95
     },
     "limelight-hydrangea:proven-winners-direct": {
       "1gal": 34.39,
@@ -2535,6 +2255,7 @@
   },
   "degraded_retailers": [
     "spring-hill",
+    "fast-growing-trees",
     "proven-winners-direct"
   ],
   "pipeline_status": "degraded"
