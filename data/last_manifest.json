@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T18:19:30.276480+00:00",
+  "timestamp": "2026-12-03T14:26:27.351942+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -923,11 +923,11 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 54,
+      "products_found": 55,
       "products_no_sizes": 24,
       "products_regional": 24,
-      "products_priced": 30,
-      "products_error": 13,
+      "products_priced": 31,
+      "products_error": 12,
       "prices_collected": 53,
       "anomalies": [],
       "price_records": {
@@ -966,7 +966,6 @@
           "7gal": 169.95
         },
         "double-knock-out-rose:fast-growing-trees": {
-          "1gal": 25.95,
           "3gal": 58.95
         },
         "coral-knock-out-rose:fast-growing-trees": {
@@ -988,6 +987,9 @@
           "3-4ft-multistem": 105.95,
           "4-5ft-multistem": 140.95,
           "5-6ft-multistem": 176.95
+        },
+        "pjm-rhododendron:fast-growing-trees": {
+          "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
           "1gal": 23.95,
@@ -2088,7 +2090,6 @@
       "7gal": 169.95
     },
     "double-knock-out-rose:fast-growing-trees": {
-      "1gal": 25.95,
       "3gal": 58.95
     },
     "coral-knock-out-rose:fast-growing-trees": {
@@ -2110,6 +2111,9 @@
       "3-4ft-multistem": 105.95,
       "4-5ft-multistem": 140.95,
       "5-6ft-multistem": 176.95
+    },
+    "pjm-rhododendron:fast-growing-trees": {
+      "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
       "1gal": 23.95,
