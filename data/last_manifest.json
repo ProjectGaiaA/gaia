@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T04:22:42.718859+00:00",
+  "timestamp": "2026-12-05T20:23:08.988608+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -928,7 +928,7 @@
       "products_regional": 24,
       "products_priced": 31,
       "products_error": 12,
-      "prices_collected": 55,
+      "prices_collected": 56,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -966,6 +966,7 @@
         },
         "double-knock-out-rose:fast-growing-trees": {
           "1gal": 25.95,
+          "2gal": 40.95,
           "3gal": 58.95
         },
         "coral-knock-out-rose:fast-growing-trees": {
@@ -1135,14 +1136,13 @@
       "products_expected": 8,
       "products_found": 8,
       "products_error": 0,
-      "prices_collected": 21,
+      "prices_collected": 20,
       "anomalies": [],
       "price_records": {
         "honeycrisp-apple-tree:stark-bros": {
           "dwarf-ez-start": 74.99,
           "dwarf": 39.99,
           "supreme": 49.99,
-          "semi-dwarf-ez-start": 64.99,
           "semi-dwarf": 49.99
         },
         "bing-cherry-tree:stark-bros": {
@@ -2091,6 +2091,7 @@
     },
     "double-knock-out-rose:fast-growing-trees": {
       "1gal": 25.95,
+      "2gal": 40.95,
       "3gal": 58.95
     },
     "coral-knock-out-rose:fast-growing-trees": {
@@ -2225,7 +2226,6 @@
       "dwarf-ez-start": 74.99,
       "dwarf": 39.99,
       "supreme": 49.99,
-      "semi-dwarf-ez-start": 64.99,
       "semi-dwarf": 49.99
     },
     "bing-cherry-tree:stark-bros": {
