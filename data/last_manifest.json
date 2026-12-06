@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T03:55:01.309529+00:00",
+  "timestamp": "2026-12-06T20:20:38.132972+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -928,7 +928,7 @@
       "products_regional": 24,
       "products_priced": 31,
       "products_error": 12,
-      "prices_collected": 57,
+      "prices_collected": 53,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -951,7 +951,6 @@
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
-          "1gal": 32.95,
           "2gal": 51.95,
           "3gal": 82.95,
           "5gal": 133.95,
@@ -979,8 +978,7 @@
           "4inch": 24.95,
           "quart": 24.95,
           "1gal": 40.95,
-          "2gal": 48.95,
-          "3gal": 59.95
+          "2gal": 48.95
         },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
@@ -994,8 +992,7 @@
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 23.95,
-          "3gal": 49.95
+          "1gal": 23.95
         },
         "big-blue-liriope:fast-growing-trees": {
           "1gal": 24.95
@@ -1013,8 +1010,7 @@
           "3gal": 40.95
         },
         "purple-fountain-grass:fast-growing-trees": {
-          "1gal": 26.95,
-          "3gal": 42.95
+          "1gal": 26.95
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
@@ -1180,7 +1176,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 614,
+  "total_prices_collected": 610,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2077,7 +2073,6 @@
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
-      "1gal": 32.95,
       "2gal": 51.95,
       "3gal": 82.95,
       "5gal": 133.95,
@@ -2105,8 +2100,7 @@
       "4inch": 24.95,
       "quart": 24.95,
       "1gal": 40.95,
-      "2gal": 48.95,
-      "3gal": 59.95
+      "2gal": 48.95
     },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
@@ -2120,8 +2114,7 @@
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 23.95,
-      "3gal": 49.95
+      "1gal": 23.95
     },
     "big-blue-liriope:fast-growing-trees": {
       "1gal": 24.95
@@ -2139,8 +2132,7 @@
       "3gal": 40.95
     },
     "purple-fountain-grass:fast-growing-trees": {
-      "1gal": 26.95,
-      "3gal": 42.95
+      "1gal": 26.95
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
