@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T20:23:08.988608+00:00",
+  "timestamp": "2026-12-06T03:55:01.309529+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -928,7 +928,7 @@
       "products_regional": 24,
       "products_priced": 31,
       "products_error": 12,
-      "prices_collected": 56,
+      "prices_collected": 57,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -1029,7 +1029,8 @@
           "default": 27.95
         },
         "catmint-walkers-low:fast-growing-trees": {
-          "quart": 13.95
+          "quart": 13.95,
+          "1gal": 26.95
         },
         "wine-and-roses-weigela:fast-growing-trees": {
           "1gal": 39.95
@@ -1179,7 +1180,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 613,
+  "total_prices_collected": 614,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2154,7 +2155,8 @@
       "default": 27.95
     },
     "catmint-walkers-low:fast-growing-trees": {
-      "quart": 13.95
+      "quart": 13.95,
+      "1gal": 26.95
     },
     "wine-and-roses-weigela:fast-growing-trees": {
       "1gal": 39.95
