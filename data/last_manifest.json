@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T20:20:38.132972+00:00",
+  "timestamp": "2026-12-07T04:11:30.532803+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -923,12 +923,12 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 55,
+      "products_found": 54,
       "products_no_sizes": 24,
       "products_regional": 24,
-      "products_priced": 31,
-      "products_error": 12,
-      "prices_collected": 53,
+      "products_priced": 30,
+      "products_error": 13,
+      "prices_collected": 52,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -1027,9 +1027,6 @@
         "catmint-walkers-low:fast-growing-trees": {
           "quart": 13.95,
           "1gal": 26.95
-        },
-        "wine-and-roses-weigela:fast-growing-trees": {
-          "1gal": 39.95
         },
         "gardenia-frost-proof:fast-growing-trees": {
           "1gal": 23.95,
@@ -1176,7 +1173,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 610,
+  "total_prices_collected": 609,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2149,9 +2146,6 @@
     "catmint-walkers-low:fast-growing-trees": {
       "quart": 13.95,
       "1gal": 26.95
-    },
-    "wine-and-roses-weigela:fast-growing-trees": {
-      "1gal": 39.95
     },
     "gardenia-frost-proof:fast-growing-trees": {
       "1gal": 23.95,
