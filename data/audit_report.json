@@ -1,9 +1,11 @@
 {
-  "alarms": [],
+  "alarms": [
+    "B_two_nursery_pairs examined only 66 two-nursery tiers (floor 70) \u2014 the check may be looking at the wrong thing"
+  ],
   "audit": "nightly_offline",
   "audits": {
     "A_cross_retailer": {
-      "denominator": 58,
+      "denominator": 67,
       "denominator_floor": 45,
       "denominator_unit": "priced rows at tiers with 3+ nurseries",
       "known_findings": 0,
@@ -12,21 +14,16 @@
       "what": "same plant+size at 3+ nurseries, >=2.5x off the median of the others"
     },
     "B_two_nursery_pairs": {
-      "denominator": 71,
+      "denominator": 66,
       "denominator_floor": 70,
       "denominator_unit": "two-nursery tiers",
       "known_findings": 0,
-      "new_findings": [
-        {
-          "detail": "green-giant-arborvitae 3gal: nature-hills $260.00 vs spring-hill $79.99 (3.3x apart)",
-          "id": "B|green-giant-arborvitae|3gal|nature-hills|spring-hill"
-        }
-      ],
-      "total_findings": 1,
+      "new_findings": [],
+      "total_findings": 0,
       "what": "same plant+size at exactly 2 nurseries, >=2.5x apart"
     },
     "C_within_retailer_inversion": {
-      "denominator": 177,
+      "denominator": 176,
       "denominator_floor": 90,
       "denominator_unit": "adjacent container pairs",
       "known_findings": 7,
@@ -55,12 +52,12 @@
     "F_stock_consistency": {
       "counts": {
         "latest_rows": 264,
-        "mobile_price_links": 262,
+        "mobile_price_links": 260,
         "pages": 101,
         "retailer_variant_availability": {
           "fast-growing-trees": {
             "None": 9,
-            "True": 41
+            "True": 40
           },
           "great-garden-plants": {
             "True": 8
@@ -70,8 +67,8 @@
             "True": 105
           },
           "planting-tree": {
-            "False": 185,
-            "True": 127
+            "False": 181,
+            "True": 131
           },
           "proven-winners-direct": {
             "False": 7,
@@ -87,8 +84,8 @@
         },
         "retailers_all_unknown_stock": [],
         "schema_instock_pages": 91,
-        "sold_out_price_cells": 275,
-        "sold_out_rows": 70,
+        "sold_out_price_cells": 271,
+        "sold_out_rows": 67,
         "table_rows": 271
       },
       "denominator": 271,
@@ -101,11 +98,11 @@
     }
   },
   "freshness": {
-    "cutoff": "2026-12-06T08:33:00.639769+00:00",
+    "cutoff": "2026-12-06T23:33:27.445630+00:00",
     "fresh_window_hours": 48,
     "future_retailers": [],
     "future_rows": [],
-    "newest_row": "2026-12-08T08:33:00.639769+00:00",
+    "newest_row": "2026-12-08T23:33:27.445630+00:00",
     "pairs_fresh": 264,
     "pairs_stale": 18,
     "pairs_total": 282,
@@ -143,102 +140,101 @@
     "stale_at_reporting_retailers": 18,
     "stalest": [
       {
-        "hours": 5840.7,
+        "hours": 5855.7,
         "plant": "sunny-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5727.9,
+        "hours": 5742.9,
         "plant": "hameln-dwarf-fountain-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5297.5,
+        "hours": 5312.6,
         "plant": "miscanthus-morning-light",
         "retailer": "planting-tree"
       },
       {
-        "hours": 3881.1,
+        "hours": 3896.1,
         "plant": "bleeding-heart",
         "retailer": "proven-winners-direct"
       },
       {
-        "hours": 2636.6,
+        "hours": 2651.6,
         "plant": "encore-azalea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 2636.0,
+        "hours": 2651.1,
         "plant": "encore-azalea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 2153.1,
+        "hours": 2168.1,
         "plant": "fire-light-hydrangea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1615.0,
+        "hours": 1630.0,
         "plant": "sunny-knock-out-rose",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1495.3,
+        "hours": 1510.3,
         "plant": "sweetbay-magnolia",
         "retailer": "nature-hills"
       },
       {
-        "hours": 844.7,
+        "hours": 859.7,
         "plant": "nandina-heavenly-bamboo",
         "retailer": "planting-tree"
       },
       {
-        "hours": 220.9,
+        "hours": 235.9,
         "plant": "pampas-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 196.6,
+        "hours": 211.6,
         "plant": "bloomstruck-hydrangea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 196.6,
+        "hours": 211.6,
         "plant": "white-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 196.5,
+        "hours": 211.5,
         "plant": "echinacea-powwow-wild-berry",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 196.5,
+        "hours": 211.5,
         "plant": "vinca-minor",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 196.5,
+        "hours": 211.5,
         "plant": "sedum-angelina",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 196.5,
+        "hours": 211.5,
         "plant": "russian-sage",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 92.6,
+        "hours": 107.6,
         "plant": "sunshine-blue-blueberry",
         "retailer": "fast-growing-trees"
       }
     ],
     "undated_rows": 0
   },
-  "generated": "2026-12-08T08:37:21.305002+00:00",
+  "generated": "2026-12-08T23:37:39.347352+00:00",
   "notices": [
-    "18 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below",
-    "B_two_nursery_pairs: 1 new lead(s) for the weekly digest"
+    "18 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below"
   ],
   "thresholds": {
     "A_ratio": 2.5,
