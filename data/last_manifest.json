@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T01:36:33.646638+00:00",
+  "timestamp": "2026-12-08T08:33:00.641226+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -11,9 +11,7 @@
       "products_priced": 77,
       "products_error": 1,
       "prices_collected": 147,
-      "anomalies": [
-        "ANOMALY: green-giant-arborvitae at nature-hills tier=3gal: $90.58 -> $260.00 (187% change)"
-      ],
+      "anomalies": [],
       "price_records": {
         "limelight-hydrangea:nature-hills": {
           "quart": 26.99
@@ -930,7 +928,7 @@
       "products_regional": 24,
       "products_priced": 30,
       "products_error": 13,
-      "prices_collected": 54,
+      "prices_collected": 53,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -967,7 +965,6 @@
         },
         "double-knock-out-rose:fast-growing-trees": {
           "1gal": 25.95,
-          "2gal": 40.95,
           "3gal": 58.95
         },
         "coral-knock-out-rose:fast-growing-trees": {
@@ -979,7 +976,7 @@
         "pink-lemonade-blueberry:fast-growing-trees": {
           "4inch": 24.95,
           "quart": 24.95,
-          "1gal": 40.95,
+          "1gal": 45.95,
           "2gal": 48.95,
           "3gal": 59.95
         },
@@ -1177,11 +1174,9 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 611,
-  "total_anomalies": 1,
-  "anomalies": [
-    "ANOMALY: green-giant-arborvitae at nature-hills tier=3gal: $90.58 -> $260.00 (187% change)"
-  ],
+  "total_prices_collected": 610,
+  "total_anomalies": 0,
+  "anomalies": [],
   "prices": {
     "limelight-hydrangea:nature-hills": {
       "quart": 26.99
@@ -2090,7 +2085,6 @@
     },
     "double-knock-out-rose:fast-growing-trees": {
       "1gal": 25.95,
-      "2gal": 40.95,
       "3gal": 58.95
     },
     "coral-knock-out-rose:fast-growing-trees": {
@@ -2102,7 +2096,7 @@
     "pink-lemonade-blueberry:fast-growing-trees": {
       "4inch": 24.95,
       "quart": 24.95,
-      "1gal": 40.95,
+      "1gal": 45.95,
       "2gal": 48.95,
       "3gal": 59.95
     },
