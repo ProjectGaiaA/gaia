@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T23:33:27.446917+00:00",
+  "timestamp": "2026-12-09T07:19:31.652608+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -11,14 +11,7 @@
       "products_priced": 77,
       "products_error": 1,
       "prices_collected": 147,
-      "anomalies": [
-        "ANOMALY: eastern-redbud at nature-hills tier=2gal: $69.48 -> $124.99 (80% change)",
-        "ANOMALY: forest-pansy-redbud at nature-hills tier=2gal: $69.99 -> $124.99 (79% change)",
-        "ANOMALY: arbequina-olive at nature-hills tier=3gal: $81.25 -> $129.99 (60% change)",
-        "ANOMALY: weeping-willow at nature-hills tier=3gal: $92.91 -> $139.99 (51% change)",
-        "ANOMALY: october-glory-maple at nature-hills tier=3gal: $69.00 -> $134.99 (96% change)",
-        "ANOMALY: heritage-river-birch at nature-hills tier=3gal-multistem: $89.42 -> $134.99 (51% change)"
-      ],
+      "anomalies": [],
       "price_records": {
         "limelight-hydrangea:nature-hills": {
           "quart": 26.99
@@ -935,7 +928,7 @@
       "products_regional": 24,
       "products_priced": 31,
       "products_error": 12,
-      "prices_collected": 53,
+      "prices_collected": 57,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -959,6 +952,7 @@
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
+          "1gal": 32.95,
           "2gal": 51.95,
           "3gal": 82.95,
           "5gal": 133.95,
@@ -986,7 +980,8 @@
           "4inch": 24.95,
           "quart": 24.95,
           "1gal": 40.95,
-          "2gal": 48.95
+          "2gal": 48.95,
+          "3gal": 59.95
         },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
@@ -1000,7 +995,8 @@
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 23.95
+          "1gal": 23.95,
+          "3gal": 49.95
         },
         "big-blue-liriope:fast-growing-trees": {
           "1gal": 24.95
@@ -1018,7 +1014,8 @@
           "3gal": 40.95
         },
         "purple-fountain-grass:fast-growing-trees": {
-          "1gal": 26.95
+          "1gal": 26.95,
+          "3gal": 42.95
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
@@ -1183,16 +1180,9 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 610,
-  "total_anomalies": 6,
-  "anomalies": [
-    "ANOMALY: eastern-redbud at nature-hills tier=2gal: $69.48 -> $124.99 (80% change)",
-    "ANOMALY: forest-pansy-redbud at nature-hills tier=2gal: $69.99 -> $124.99 (79% change)",
-    "ANOMALY: arbequina-olive at nature-hills tier=3gal: $81.25 -> $129.99 (60% change)",
-    "ANOMALY: weeping-willow at nature-hills tier=3gal: $92.91 -> $139.99 (51% change)",
-    "ANOMALY: october-glory-maple at nature-hills tier=3gal: $69.00 -> $134.99 (96% change)",
-    "ANOMALY: heritage-river-birch at nature-hills tier=3gal-multistem: $89.42 -> $134.99 (51% change)"
-  ],
+  "total_prices_collected": 614,
+  "total_anomalies": 0,
+  "anomalies": [],
   "prices": {
     "limelight-hydrangea:nature-hills": {
       "quart": 26.99
@@ -2088,6 +2078,7 @@
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
+      "1gal": 32.95,
       "2gal": 51.95,
       "3gal": 82.95,
       "5gal": 133.95,
@@ -2115,7 +2106,8 @@
       "4inch": 24.95,
       "quart": 24.95,
       "1gal": 40.95,
-      "2gal": 48.95
+      "2gal": 48.95,
+      "3gal": 59.95
     },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
@@ -2129,7 +2121,8 @@
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 23.95
+      "1gal": 23.95,
+      "3gal": 49.95
     },
     "big-blue-liriope:fast-growing-trees": {
       "1gal": 24.95
@@ -2147,7 +2140,8 @@
       "3gal": 40.95
     },
     "purple-fountain-grass:fast-growing-trees": {
-      "1gal": 26.95
+      "1gal": 26.95,
+      "3gal": 42.95
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
