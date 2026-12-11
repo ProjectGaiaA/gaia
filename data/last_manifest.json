@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T11:14:33.556856+00:00",
+  "timestamp": "2026-12-11T05:23:53.053147+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -69,7 +69,7 @@
         "green-giant-arborvitae:nature-hills": {
           "quart": 19.99,
           "1gal": 31.2,
-          "3gal": 134.99
+          "3gal": 90.58
         },
         "bloodgood-japanese-maple:nature-hills": {
           "3gal": 156.61
@@ -923,12 +923,12 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 56,
+      "products_found": 57,
       "products_no_sizes": 24,
       "products_regional": 24,
-      "products_priced": 32,
-      "products_error": 11,
-      "prices_collected": 55,
+      "products_priced": 33,
+      "products_error": 10,
+      "prices_collected": 59,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -952,6 +952,7 @@
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
+          "1gal": 32.95,
           "2gal": 51.95,
           "3gal": 82.95,
           "5gal": 133.95,
@@ -983,7 +984,8 @@
           "4inch": 24.95,
           "quart": 24.95,
           "1gal": 40.95,
-          "2gal": 48.95
+          "2gal": 48.95,
+          "3gal": 59.95
         },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
@@ -997,7 +999,8 @@
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 23.95
+          "1gal": 23.95,
+          "3gal": 49.95
         },
         "big-blue-liriope:fast-growing-trees": {
           "1gal": 24.95
@@ -1015,10 +1018,14 @@
           "3gal": 40.95
         },
         "purple-fountain-grass:fast-growing-trees": {
-          "1gal": 26.95
+          "1gal": 26.95,
+          "3gal": 42.95
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
+        },
+        "pampas-grass:fast-growing-trees": {
+          "3gal": 50.95
         },
         "astilbe:fast-growing-trees": {
           "default": 32.95
@@ -1047,7 +1054,6 @@
           "3gal": 60.95
         },
         "autumn-angel-encore-azalea:fast-growing-trees": {
-          "1gal": 33.95,
           "3gal": 60.95
         }
       },
@@ -1073,12 +1079,12 @@
           "quart": 22.99
         },
         "astilbe:proven-winners-direct": {
-          "1gal": 37.99,
-          "quart": 20.99
+          "quart": 20.99,
+          "1gal": 37.99
         },
         "heuchera-coral-bells:proven-winners-direct": {
-          "0-65-gallon": 24.74,
-          "quart": 20.99
+          "quart": 20.99,
+          "0-65-gallon": 24.74
         },
         "bee-balm:proven-winners-direct": {
           "0-65-gallon": 32.99
@@ -1180,7 +1186,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 612,
+  "total_prices_collected": 616,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -1240,7 +1246,7 @@
     "green-giant-arborvitae:nature-hills": {
       "quart": 19.99,
       "1gal": 31.2,
-      "3gal": 134.99
+      "3gal": 90.58
     },
     "bloodgood-japanese-maple:nature-hills": {
       "3gal": 156.61
@@ -2078,6 +2084,7 @@
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
+      "1gal": 32.95,
       "2gal": 51.95,
       "3gal": 82.95,
       "5gal": 133.95,
@@ -2109,7 +2116,8 @@
       "4inch": 24.95,
       "quart": 24.95,
       "1gal": 40.95,
-      "2gal": 48.95
+      "2gal": 48.95,
+      "3gal": 59.95
     },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
@@ -2123,7 +2131,8 @@
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 23.95
+      "1gal": 23.95,
+      "3gal": 49.95
     },
     "big-blue-liriope:fast-growing-trees": {
       "1gal": 24.95
@@ -2141,10 +2150,14 @@
       "3gal": 40.95
     },
     "purple-fountain-grass:fast-growing-trees": {
-      "1gal": 26.95
+      "1gal": 26.95,
+      "3gal": 42.95
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
+    },
+    "pampas-grass:fast-growing-trees": {
+      "3gal": 50.95
     },
     "astilbe:fast-growing-trees": {
       "default": 32.95
@@ -2173,7 +2186,6 @@
       "3gal": 60.95
     },
     "autumn-angel-encore-azalea:fast-growing-trees": {
-      "1gal": 33.95,
       "3gal": 60.95
     },
     "limelight-hydrangea:proven-winners-direct": {
@@ -2184,12 +2196,12 @@
       "quart": 22.99
     },
     "astilbe:proven-winners-direct": {
-      "1gal": 37.99,
-      "quart": 20.99
+      "quart": 20.99,
+      "1gal": 37.99
     },
     "heuchera-coral-bells:proven-winners-direct": {
-      "0-65-gallon": 24.74,
-      "quart": 20.99
+      "quart": 20.99,
+      "0-65-gallon": 24.74
     },
     "bee-balm:proven-winners-direct": {
       "0-65-gallon": 32.99
