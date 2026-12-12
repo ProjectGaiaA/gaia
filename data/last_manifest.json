@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T12:24:19.534641+00:00",
+  "timestamp": "2026-12-12T05:17:26.539870+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -789,56 +789,53 @@
       "status": "completed",
       "products_expected": 40,
       "products_found": 38,
-      "products_no_sizes": 7,
+      "products_no_sizes": 3,
       "products_regional": 0,
-      "products_priced": 31,
+      "products_priced": 35,
       "products_error": 2,
-      "prices_collected": 58,
+      "prices_collected": 52,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:spring-hill": {
-          "4-5ft": 116.99,
-          "1gal": 25.99
+          "jumbo-bareroot": 74.99,
+          "4-5ft": 116.99
         },
         "nikko-blue-hydrangea:spring-hill": {
-          "premium-bareroot": 9.99,
-          "1gal": 39.99
+          "premium-bareroot": 9.99
+        },
+        "bloomstruck-hydrangea:spring-hill": {
+          "jumbo-bareroot": 89.99,
+          "1gal": 59.99
         },
         "summer-crush-hydrangea:spring-hill": {
-          "1gal": 89.99,
-          "4inch": 29.99,
-          "jumbo-bareroot": 79.99
+          "1gal": 89.99
         },
         "honeycrisp-apple-tree:spring-hill": {
           "2gal": 69.99,
           "1gal": 49.99,
-          "5-6ft": 99.99
+          "5-6ft": 99.99,
+          "2-4ft": 74.99
         },
         "bartlett-pear-tree:spring-hill": {
           "default": 29.99
         },
         "emerald-green-arborvitae:spring-hill": {
-          "12-18in-bareroot": 19.99,
-          "18-24in-bareroot": 39.99,
-          "24-36in-bareroot": 59.99,
-          "36-48in-bareroot": 79.99,
-          "48-54in-bareroot": 90.99,
-          "12-18in": 19.99,
-          "18-24in": 39.99,
-          "24-36in": 59.99,
-          "36-48in": 79.99,
-          "48-54in": 129.99
+          "1-2ft": 19.99,
+          "3-4ft": 79.99,
+          "5-6ft": 199.99,
+          "36-48in": 79.99
         },
         "green-giant-arborvitae:spring-hill": {
-          "12-18in-bareroot": 17.49,
-          "24-36in": 59.99,
-          "36-48in": 79.99,
-          "3gal": 79.99,
-          "12-18in": 19.99
+          "1-2ft": 19.99,
+          "3-4ft": 67.99,
+          "5-6ft": 199.99
         },
         "bloodgood-japanese-maple:spring-hill": {
           "3gal": 129.99,
           "2-4ft": 109.99
+        },
+        "coral-bark-japanese-maple:spring-hill": {
+          "2-4ft": 169.99
         },
         "crimson-queen-japanese-maple:spring-hill": {
           "default": 49.99
@@ -873,22 +870,21 @@
         },
         "yoshino-cherry:spring-hill": {
           "2-4ft": 129.99,
-          "5-6ft": 179.99,
-          "5gal": 179.99
+          "5-6ft": 179.99
         },
         "gibraltar-azalea:spring-hill": {
           "default": 24.99
         },
         "echinacea-powwow-wild-berry:spring-hill": {
-          "2-5-pot": 14.99,
-          "2-5inch-bareroot": 14.99
+          "2-5-pot": 14.99
         },
         "big-blue-liriope:spring-hill": {
-          "premium-bareroot": 11.19,
-          "1gal": 29.99
+          "premium-bareroot": 11.19
         },
         "pink-muhly-grass:spring-hill": {
-          "3inch-bareroot": 16.99
+          "jumbo-bareroot": 39.99,
+          "3inch-bareroot": 16.99,
+          "3inch": 12.99
         },
         "blue-fescue-elijah-blue:spring-hill": {
           "premium-bareroot": 14.99
@@ -908,6 +904,9 @@
         "happy-returns-daylily:spring-hill": {
           "jumbo-bareroot": 39.99
         },
+        "bee-balm:spring-hill": {
+          "jumbo-bareroot": 49.99
+        },
         "russian-sage:spring-hill": {
           "bareroot": 24.99,
           "jumbo-bareroot": 39.99,
@@ -915,9 +914,12 @@
         },
         "october-glory-maple:spring-hill": {
           "2-4ft": 134.99
+        },
+        "dwarf-alberta-spruce:spring-hill": {
+          "1gal": 49.99
         }
       },
-      "health": "degraded"
+      "health": "healthy"
     },
     {
       "retailer_id": "fast-growing-trees",
@@ -928,7 +930,7 @@
       "products_regional": 24,
       "products_priced": 33,
       "products_error": 10,
-      "prices_collected": 59,
+      "prices_collected": 57,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -952,7 +954,6 @@
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
-          "1gal": 32.95,
           "2gal": 51.95,
           "3gal": 82.95,
           "5gal": 133.95,
@@ -984,13 +985,13 @@
           "4inch": 24.95,
           "quart": 24.95,
           "1gal": 40.95,
-          "2gal": 48.95,
-          "3gal": 59.95
+          "2gal": 48.95
         },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
         },
         "crape-myrtle:fast-growing-trees": {
+          "1-2ft-multistem": 64.95,
           "3-4ft-multistem": 105.95,
           "4-5ft-multistem": 140.95,
           "5-6ft-multistem": 176.95
@@ -999,8 +1000,7 @@
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 23.95,
-          "3gal": 49.95
+          "1gal": 23.95
         },
         "big-blue-liriope:fast-growing-trees": {
           "1gal": 24.95
@@ -1018,8 +1018,7 @@
           "3gal": 40.95
         },
         "purple-fountain-grass:fast-growing-trees": {
-          "1gal": 26.95,
-          "3gal": 42.95
+          "1gal": 26.95
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
@@ -1051,9 +1050,10 @@
           "3gal": 66.95
         },
         "autumn-twist-encore-azalea:fast-growing-trees": {
-          "3gal": 60.95
+          "1gal": 34.95
         },
         "autumn-angel-encore-azalea:fast-growing-trees": {
+          "1gal": 33.95,
           "3gal": 60.95
         }
       },
@@ -1072,8 +1072,8 @@
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:proven-winners-direct": {
-          "1gal": 32.24,
-          "quart": 17.24
+          "quart": 17.24,
+          "1gal": 32.24
         },
         "incrediball-hydrangea:proven-winners-direct": {
           "quart": 22.99
@@ -1090,8 +1090,8 @@
           "0-65-gallon": 32.99
         },
         "russian-sage:proven-winners-direct": {
-          "0-65-gallon": 32.99,
-          "quart": 20.99
+          "quart": 20.99,
+          "0-65-gallon": 32.99
         },
         "rose-of-sharon:proven-winners-direct": {
           "quart": 17.24
@@ -1186,7 +1186,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 616,
+  "total_prices_collected": 608,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -1944,48 +1944,45 @@
       "4-5ft": 144.95
     },
     "limelight-hydrangea:spring-hill": {
-      "4-5ft": 116.99,
-      "1gal": 25.99
+      "jumbo-bareroot": 74.99,
+      "4-5ft": 116.99
     },
     "nikko-blue-hydrangea:spring-hill": {
-      "premium-bareroot": 9.99,
-      "1gal": 39.99
+      "premium-bareroot": 9.99
+    },
+    "bloomstruck-hydrangea:spring-hill": {
+      "jumbo-bareroot": 89.99,
+      "1gal": 59.99
     },
     "summer-crush-hydrangea:spring-hill": {
-      "1gal": 89.99,
-      "4inch": 29.99,
-      "jumbo-bareroot": 79.99
+      "1gal": 89.99
     },
     "honeycrisp-apple-tree:spring-hill": {
       "2gal": 69.99,
       "1gal": 49.99,
-      "5-6ft": 99.99
+      "5-6ft": 99.99,
+      "2-4ft": 74.99
     },
     "bartlett-pear-tree:spring-hill": {
       "default": 29.99
     },
     "emerald-green-arborvitae:spring-hill": {
-      "12-18in-bareroot": 19.99,
-      "18-24in-bareroot": 39.99,
-      "24-36in-bareroot": 59.99,
-      "36-48in-bareroot": 79.99,
-      "48-54in-bareroot": 90.99,
-      "12-18in": 19.99,
-      "18-24in": 39.99,
-      "24-36in": 59.99,
-      "36-48in": 79.99,
-      "48-54in": 129.99
+      "1-2ft": 19.99,
+      "3-4ft": 79.99,
+      "5-6ft": 199.99,
+      "36-48in": 79.99
     },
     "green-giant-arborvitae:spring-hill": {
-      "12-18in-bareroot": 17.49,
-      "24-36in": 59.99,
-      "36-48in": 79.99,
-      "3gal": 79.99,
-      "12-18in": 19.99
+      "1-2ft": 19.99,
+      "3-4ft": 67.99,
+      "5-6ft": 199.99
     },
     "bloodgood-japanese-maple:spring-hill": {
       "3gal": 129.99,
       "2-4ft": 109.99
+    },
+    "coral-bark-japanese-maple:spring-hill": {
+      "2-4ft": 169.99
     },
     "crimson-queen-japanese-maple:spring-hill": {
       "default": 49.99
@@ -2020,22 +2017,21 @@
     },
     "yoshino-cherry:spring-hill": {
       "2-4ft": 129.99,
-      "5-6ft": 179.99,
-      "5gal": 179.99
+      "5-6ft": 179.99
     },
     "gibraltar-azalea:spring-hill": {
       "default": 24.99
     },
     "echinacea-powwow-wild-berry:spring-hill": {
-      "2-5-pot": 14.99,
-      "2-5inch-bareroot": 14.99
+      "2-5-pot": 14.99
     },
     "big-blue-liriope:spring-hill": {
-      "premium-bareroot": 11.19,
-      "1gal": 29.99
+      "premium-bareroot": 11.19
     },
     "pink-muhly-grass:spring-hill": {
-      "3inch-bareroot": 16.99
+      "jumbo-bareroot": 39.99,
+      "3inch-bareroot": 16.99,
+      "3inch": 12.99
     },
     "blue-fescue-elijah-blue:spring-hill": {
       "premium-bareroot": 14.99
@@ -2055,6 +2051,9 @@
     "happy-returns-daylily:spring-hill": {
       "jumbo-bareroot": 39.99
     },
+    "bee-balm:spring-hill": {
+      "jumbo-bareroot": 49.99
+    },
     "russian-sage:spring-hill": {
       "bareroot": 24.99,
       "jumbo-bareroot": 39.99,
@@ -2062,6 +2061,9 @@
     },
     "october-glory-maple:spring-hill": {
       "2-4ft": 134.99
+    },
+    "dwarf-alberta-spruce:spring-hill": {
+      "1gal": 49.99
     },
     "limelight-hydrangea:fast-growing-trees": {
       "quart": 33.95
@@ -2084,7 +2086,6 @@
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
-      "1gal": 32.95,
       "2gal": 51.95,
       "3gal": 82.95,
       "5gal": 133.95,
@@ -2116,13 +2117,13 @@
       "4inch": 24.95,
       "quart": 24.95,
       "1gal": 40.95,
-      "2gal": 48.95,
-      "3gal": 59.95
+      "2gal": 48.95
     },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
     },
     "crape-myrtle:fast-growing-trees": {
+      "1-2ft-multistem": 64.95,
       "3-4ft-multistem": 105.95,
       "4-5ft-multistem": 140.95,
       "5-6ft-multistem": 176.95
@@ -2131,8 +2132,7 @@
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 23.95,
-      "3gal": 49.95
+      "1gal": 23.95
     },
     "big-blue-liriope:fast-growing-trees": {
       "1gal": 24.95
@@ -2150,8 +2150,7 @@
       "3gal": 40.95
     },
     "purple-fountain-grass:fast-growing-trees": {
-      "1gal": 26.95,
-      "3gal": 42.95
+      "1gal": 26.95
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
@@ -2183,14 +2182,15 @@
       "3gal": 66.95
     },
     "autumn-twist-encore-azalea:fast-growing-trees": {
-      "3gal": 60.95
+      "1gal": 34.95
     },
     "autumn-angel-encore-azalea:fast-growing-trees": {
+      "1gal": 33.95,
       "3gal": 60.95
     },
     "limelight-hydrangea:proven-winners-direct": {
-      "1gal": 32.24,
-      "quart": 17.24
+      "quart": 17.24,
+      "1gal": 32.24
     },
     "incrediball-hydrangea:proven-winners-direct": {
       "quart": 22.99
@@ -2207,8 +2207,8 @@
       "0-65-gallon": 32.99
     },
     "russian-sage:proven-winners-direct": {
-      "0-65-gallon": 32.99,
-      "quart": 20.99
+      "quart": 20.99,
+      "0-65-gallon": 32.99
     },
     "rose-of-sharon:proven-winners-direct": {
       "quart": 17.24
@@ -2274,7 +2274,6 @@
     }
   },
   "degraded_retailers": [
-    "spring-hill",
     "fast-growing-trees",
     "proven-winners-direct"
   ],
