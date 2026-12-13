@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T03:51:12.938587+00:00",
+  "timestamp": "2026-12-13T10:36:03.229491+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -930,7 +930,7 @@
       "products_regional": 24,
       "products_priced": 33,
       "products_error": 10,
-      "prices_collected": 57,
+      "prices_collected": 61,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -954,6 +954,7 @@
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
+          "1gal": 32.95,
           "2gal": 51.95,
           "3gal": 82.95,
           "5gal": 133.95,
@@ -985,7 +986,8 @@
           "4inch": 24.95,
           "quart": 24.95,
           "1gal": 40.95,
-          "2gal": 48.95
+          "2gal": 48.95,
+          "3gal": 59.95
         },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
@@ -1000,7 +1002,8 @@
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 23.95
+          "1gal": 23.95,
+          "3gal": 49.95
         },
         "big-blue-liriope:fast-growing-trees": {
           "1gal": 24.95
@@ -1018,7 +1021,8 @@
           "3gal": 40.95
         },
         "purple-fountain-grass:fast-growing-trees": {
-          "1gal": 26.95
+          "1gal": 26.95,
+          "3gal": 42.95
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
@@ -1141,15 +1145,52 @@
       "retailer_id": "stark-bros",
       "status": "completed",
       "products_expected": 8,
-      "products_found": 0,
-      "products_error": 8,
-      "prices_collected": 0,
+      "products_found": 8,
+      "products_error": 0,
+      "prices_collected": 20,
       "anomalies": [],
-      "price_records": {},
-      "health": "degraded"
+      "price_records": {
+        "honeycrisp-apple-tree:stark-bros": {
+          "dwarf-ez-start": 74.99,
+          "dwarf": 39.99,
+          "supreme": 49.99,
+          "semi-dwarf": 49.99
+        },
+        "bing-cherry-tree:stark-bros": {
+          "semi-dwarf": 59.99,
+          "supreme": 69.99
+        },
+        "elberta-peach-tree:stark-bros": {
+          "semi-dwarf": 49.99,
+          "supreme": 69.99
+        },
+        "bartlett-pear-tree:stark-bros": {
+          "dwarf-ez-start": 74.99,
+          "dwarf": 49.99,
+          "supreme": 59.99,
+          "semi-dwarf-ez-start": 64.99,
+          "semi-dwarf": 39.99,
+          "supreme-ez-start": 75.99,
+          "standard-ez-start": 64.99,
+          "standard": 49.99
+        },
+        "double-knock-out-rose:stark-bros": {
+          "default": 15.99
+        },
+        "duke-blueberry:stark-bros": {
+          "default": 25.99
+        },
+        "patriot-blueberry:stark-bros": {
+          "default": 27.99
+        },
+        "pink-lemonade-blueberry:stark-bros": {
+          "default": 37.99
+        }
+      },
+      "health": "healthy"
     }
   ],
-  "total_prices_collected": 588,
+  "total_prices_collected": 612,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2049,6 +2090,7 @@
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
+      "1gal": 32.95,
       "2gal": 51.95,
       "3gal": 82.95,
       "5gal": 133.95,
@@ -2080,7 +2122,8 @@
       "4inch": 24.95,
       "quart": 24.95,
       "1gal": 40.95,
-      "2gal": 48.95
+      "2gal": 48.95,
+      "3gal": 59.95
     },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
@@ -2095,7 +2138,8 @@
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 23.95
+      "1gal": 23.95,
+      "3gal": 49.95
     },
     "big-blue-liriope:fast-growing-trees": {
       "1gal": 24.95
@@ -2113,7 +2157,8 @@
       "3gal": 40.95
     },
     "purple-fountain-grass:fast-growing-trees": {
-      "1gal": 26.95
+      "1gal": 26.95,
+      "3gal": 42.95
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
@@ -2198,12 +2243,47 @@
     },
     "double-knock-out-rose:great-garden-plants": {
       "quart": 23.99
+    },
+    "honeycrisp-apple-tree:stark-bros": {
+      "dwarf-ez-start": 74.99,
+      "dwarf": 39.99,
+      "supreme": 49.99,
+      "semi-dwarf": 49.99
+    },
+    "bing-cherry-tree:stark-bros": {
+      "semi-dwarf": 59.99,
+      "supreme": 69.99
+    },
+    "elberta-peach-tree:stark-bros": {
+      "semi-dwarf": 49.99,
+      "supreme": 69.99
+    },
+    "bartlett-pear-tree:stark-bros": {
+      "dwarf-ez-start": 74.99,
+      "dwarf": 49.99,
+      "supreme": 59.99,
+      "semi-dwarf-ez-start": 64.99,
+      "semi-dwarf": 39.99,
+      "supreme-ez-start": 75.99,
+      "standard-ez-start": 64.99,
+      "standard": 49.99
+    },
+    "double-knock-out-rose:stark-bros": {
+      "default": 15.99
+    },
+    "duke-blueberry:stark-bros": {
+      "default": 25.99
+    },
+    "patriot-blueberry:stark-bros": {
+      "default": 27.99
+    },
+    "pink-lemonade-blueberry:stark-bros": {
+      "default": 37.99
     }
   },
   "degraded_retailers": [
     "fast-growing-trees",
-    "proven-winners-direct",
-    "stark-bros"
+    "proven-winners-direct"
   ],
   "pipeline_status": "degraded"
 }

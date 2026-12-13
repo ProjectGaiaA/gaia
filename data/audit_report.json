@@ -12,7 +12,7 @@
       "what": "same plant+size at 3+ nurseries, >=2.5x off the median of the others"
     },
     "B_two_nursery_pairs": {
-      "denominator": 72,
+      "denominator": 74,
       "denominator_floor": 70,
       "denominator_unit": "two-nursery tiers",
       "known_findings": 0,
@@ -21,7 +21,7 @@
       "what": "same plant+size at exactly 2 nurseries, >=2.5x apart"
     },
     "C_within_retailer_inversion": {
-      "denominator": 176,
+      "denominator": 180,
       "denominator_floor": 90,
       "denominator_unit": "adjacent container pairs",
       "known_findings": 7,
@@ -50,12 +50,12 @@
     "F_stock_consistency": {
       "counts": {
         "latest_rows": 266,
-        "mobile_price_links": 273,
+        "mobile_price_links": 276,
         "pages": 101,
         "retailer_variant_availability": {
           "fast-growing-trees": {
-            "None": 9,
-            "True": 44
+            "None": 10,
+            "True": 47
           },
           "great-garden-plants": {
             "True": 8
@@ -96,11 +96,11 @@
     }
   },
   "freshness": {
-    "cutoff": "2026-12-11T03:49:58.051877+00:00",
+    "cutoff": "2026-12-11T10:36:03.228020+00:00",
     "fresh_window_hours": 48,
     "future_retailers": [],
     "future_rows": [],
-    "newest_row": "2026-12-13T03:49:58.051877+00:00",
+    "newest_row": "2026-12-13T10:36:03.228020+00:00",
     "pairs_fresh": 266,
     "pairs_stale": 16,
     "pairs_total": 282,
@@ -138,89 +138,89 @@
     "stale_at_reporting_retailers": 16,
     "stalest": [
       {
-        "hours": 5956.0,
+        "hours": 5962.7,
         "plant": "sunny-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5843.2,
+        "hours": 5849.9,
         "plant": "hameln-dwarf-fountain-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5412.8,
+        "hours": 5419.6,
         "plant": "miscanthus-morning-light",
         "retailer": "planting-tree"
       },
       {
-        "hours": 3996.3,
+        "hours": 4003.1,
         "plant": "bleeding-heart",
         "retailer": "proven-winners-direct"
       },
       {
-        "hours": 2751.9,
+        "hours": 2758.6,
         "plant": "encore-azalea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 2751.3,
+        "hours": 2758.1,
         "plant": "encore-azalea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 2268.4,
+        "hours": 2275.1,
         "plant": "fire-light-hydrangea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1730.2,
+        "hours": 1737.0,
         "plant": "sunny-knock-out-rose",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1610.5,
+        "hours": 1617.3,
         "plant": "sweetbay-magnolia",
         "retailer": "nature-hills"
       },
       {
-        "hours": 960.0,
+        "hours": 966.7,
         "plant": "nandina-heavenly-bamboo",
         "retailer": "planting-tree"
       },
       {
-        "hours": 311.9,
+        "hours": 318.7,
         "plant": "bloomstruck-hydrangea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 311.8,
+        "hours": 318.6,
         "plant": "echinacea-powwow-wild-berry",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 311.8,
+        "hours": 318.6,
         "plant": "vinca-minor",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 311.8,
+        "hours": 318.6,
         "plant": "sedum-angelina",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 311.8,
+        "hours": 318.5,
         "plant": "russian-sage",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 73.4,
+        "hours": 80.2,
         "plant": "sunshine-blue-blueberry",
         "retailer": "fast-growing-trees"
       }
     ],
     "undated_rows": 0
   },
-  "generated": "2026-12-13T03:56:00.081137+00:00",
+  "generated": "2026-12-13T10:40:02.426628+00:00",
   "notices": [
     "16 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below"
   ],
