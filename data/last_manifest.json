@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T10:56:50.940068+00:00",
+  "timestamp": "2026-12-15T09:32:21.444034+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -804,8 +804,8 @@
           "premium-bareroot": 9.99
         },
         "bloomstruck-hydrangea:spring-hill": {
-          "jumbo-bareroot": 89.99,
-          "1gal": 59.99
+          "jumbo-bareroot": 99.99,
+          "1gal": 69.99
         },
         "summer-crush-hydrangea:spring-hill": {
           "1gal": 89.99
@@ -820,7 +820,7 @@
           "default": 29.99
         },
         "emerald-green-arborvitae:spring-hill": {
-          "1-2ft": 19.99,
+          "1-2ft": 24.99,
           "3-4ft": 79.99,
           "5-6ft": 199.99,
           "36-48in": 79.99
@@ -870,7 +870,7 @@
         },
         "yoshino-cherry:spring-hill": {
           "2-4ft": 129.99,
-          "5-6ft": 179.99
+          "5-6ft": 189.99
         },
         "gibraltar-azalea:spring-hill": {
           "default": 24.99
@@ -925,12 +925,12 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 58,
+      "products_found": 56,
       "products_no_sizes": 24,
       "products_regional": 24,
-      "products_priced": 34,
-      "products_error": 9,
-      "prices_collected": 58,
+      "products_priced": 32,
+      "products_error": 11,
+      "prices_collected": 55,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -940,7 +940,6 @@
           "quart": 24.95
         },
         "endless-summer-hydrangea:fast-growing-trees": {
-          "1gal": 32.95,
           "2gal": 54.95,
           "3gal": 93.95
         },
@@ -975,9 +974,6 @@
         "white-knock-out-rose:fast-growing-trees": {
           "1gal": 38.95
         },
-        "coral-knock-out-rose:fast-growing-trees": {
-          "3gal": 63.95
-        },
         "duke-blueberry:fast-growing-trees": {
           "default": 51.95
         },
@@ -986,9 +982,6 @@
           "quart": 24.95,
           "1gal": 40.95,
           "2gal": 48.95
-        },
-        "sunshine-blue-blueberry:fast-growing-trees": {
-          "1gal": 30.95
         },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
@@ -1146,13 +1139,14 @@
       "products_expected": 8,
       "products_found": 8,
       "products_error": 0,
-      "prices_collected": 20,
+      "prices_collected": 21,
       "anomalies": [],
       "price_records": {
         "honeycrisp-apple-tree:stark-bros": {
           "dwarf-ez-start": 74.99,
           "dwarf": 39.99,
           "supreme": 49.99,
+          "semi-dwarf-ez-start": 64.99,
           "semi-dwarf": 49.99
         },
         "bing-cherry-tree:stark-bros": {
@@ -1189,7 +1183,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 609,
+  "total_prices_collected": 607,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -1954,8 +1948,8 @@
       "premium-bareroot": 9.99
     },
     "bloomstruck-hydrangea:spring-hill": {
-      "jumbo-bareroot": 89.99,
-      "1gal": 59.99
+      "jumbo-bareroot": 99.99,
+      "1gal": 69.99
     },
     "summer-crush-hydrangea:spring-hill": {
       "1gal": 89.99
@@ -1970,7 +1964,7 @@
       "default": 29.99
     },
     "emerald-green-arborvitae:spring-hill": {
-      "1-2ft": 19.99,
+      "1-2ft": 24.99,
       "3-4ft": 79.99,
       "5-6ft": 199.99,
       "36-48in": 79.99
@@ -2020,7 +2014,7 @@
     },
     "yoshino-cherry:spring-hill": {
       "2-4ft": 129.99,
-      "5-6ft": 179.99
+      "5-6ft": 189.99
     },
     "gibraltar-azalea:spring-hill": {
       "default": 24.99
@@ -2075,7 +2069,6 @@
       "quart": 24.95
     },
     "endless-summer-hydrangea:fast-growing-trees": {
-      "1gal": 32.95,
       "2gal": 54.95,
       "3gal": 93.95
     },
@@ -2110,9 +2103,6 @@
     "white-knock-out-rose:fast-growing-trees": {
       "1gal": 38.95
     },
-    "coral-knock-out-rose:fast-growing-trees": {
-      "3gal": 63.95
-    },
     "duke-blueberry:fast-growing-trees": {
       "default": 51.95
     },
@@ -2121,9 +2111,6 @@
       "quart": 24.95,
       "1gal": 40.95,
       "2gal": 48.95
-    },
-    "sunshine-blue-blueberry:fast-growing-trees": {
-      "1gal": 30.95
     },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
@@ -2246,6 +2233,7 @@
       "dwarf-ez-start": 74.99,
       "dwarf": 39.99,
       "supreme": 49.99,
+      "semi-dwarf-ez-start": 64.99,
       "semi-dwarf": 49.99
     },
     "bing-cherry-tree:stark-bros": {
