@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T09:32:21.444034+00:00",
+  "timestamp": "2026-12-15T16:58:47.038389+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -19,7 +19,7 @@
         "endless-summer-hydrangea:nature-hills": {
           "1gal": 43.74,
           "2gal": 65.1,
-          "3gal": 77.01
+          "3gal": 53.91
         },
         "bloomstruck-hydrangea:nature-hills": {
           "quart": 23.49,
@@ -232,7 +232,7 @@
         "blue-rug-juniper:nature-hills": {
           "1gal": 44.5,
           "2gal": 59.61,
-          "3gal": 84.75
+          "3gal": 59.33
         },
         "pink-muhly-grass:nature-hills": {
           "quart": 19.99
@@ -930,7 +930,7 @@
       "products_regional": 24,
       "products_priced": 32,
       "products_error": 11,
-      "prices_collected": 55,
+      "prices_collected": 58,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -953,6 +953,7 @@
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
+          "1gal": 32.95,
           "2gal": 51.95,
           "3gal": 82.95,
           "5gal": 133.95,
@@ -981,7 +982,8 @@
           "4inch": 24.95,
           "quart": 24.95,
           "1gal": 40.95,
-          "2gal": 48.95
+          "2gal": 48.95,
+          "3gal": 59.95
         },
         "dogwood-tree:fast-growing-trees": {
           "4-5ft": 154.95
@@ -996,7 +998,8 @@
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 23.95
+          "1gal": 23.95,
+          "3gal": 49.95
         },
         "big-blue-liriope:fast-growing-trees": {
           "1gal": 24.95
@@ -1014,7 +1017,8 @@
           "3gal": 40.95
         },
         "purple-fountain-grass:fast-growing-trees": {
-          "1gal": 26.95
+          "1gal": 26.95,
+          "3gal": 42.95
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
@@ -1042,8 +1046,7 @@
           "3gal": 45.95
         },
         "autumn-royalty-encore-azalea:fast-growing-trees": {
-          "1gal": 34.95,
-          "3gal": 66.95
+          "1gal": 34.95
         },
         "autumn-twist-encore-azalea:fast-growing-trees": {
           "1gal": 34.95
@@ -1183,7 +1186,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 607,
+  "total_prices_collected": 610,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -1193,7 +1196,7 @@
     "endless-summer-hydrangea:nature-hills": {
       "1gal": 43.74,
       "2gal": 65.1,
-      "3gal": 77.01
+      "3gal": 53.91
     },
     "bloomstruck-hydrangea:nature-hills": {
       "quart": 23.49,
@@ -1406,7 +1409,7 @@
     "blue-rug-juniper:nature-hills": {
       "1gal": 44.5,
       "2gal": 59.61,
-      "3gal": 84.75
+      "3gal": 59.33
     },
     "pink-muhly-grass:nature-hills": {
       "quart": 19.99
@@ -2082,6 +2085,7 @@
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
+      "1gal": 32.95,
       "2gal": 51.95,
       "3gal": 82.95,
       "5gal": 133.95,
@@ -2110,7 +2114,8 @@
       "4inch": 24.95,
       "quart": 24.95,
       "1gal": 40.95,
-      "2gal": 48.95
+      "2gal": 48.95,
+      "3gal": 59.95
     },
     "dogwood-tree:fast-growing-trees": {
       "4-5ft": 154.95
@@ -2125,7 +2130,8 @@
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 23.95
+      "1gal": 23.95,
+      "3gal": 49.95
     },
     "big-blue-liriope:fast-growing-trees": {
       "1gal": 24.95
@@ -2143,7 +2149,8 @@
       "3gal": 40.95
     },
     "purple-fountain-grass:fast-growing-trees": {
-      "1gal": 26.95
+      "1gal": 26.95,
+      "3gal": 42.95
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
@@ -2171,8 +2178,7 @@
       "3gal": 45.95
     },
     "autumn-royalty-encore-azalea:fast-growing-trees": {
-      "1gal": 34.95,
-      "3gal": 66.95
+      "1gal": 34.95
     },
     "autumn-twist-encore-azalea:fast-growing-trees": {
       "1gal": 34.95

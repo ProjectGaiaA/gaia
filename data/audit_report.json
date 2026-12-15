@@ -12,7 +12,7 @@
       "what": "same plant+size at 3+ nurseries, >=2.5x off the median of the others"
     },
     "B_two_nursery_pairs": {
-      "denominator": 73,
+      "denominator": 74,
       "denominator_floor": 70,
       "denominator_unit": "two-nursery tiers",
       "known_findings": 0,
@@ -21,12 +21,17 @@
       "what": "same plant+size at exactly 2 nurseries, >=2.5x apart"
     },
     "C_within_retailer_inversion": {
-      "denominator": 175,
+      "denominator": 178,
       "denominator_floor": 90,
       "denominator_unit": "adjacent container pairs",
       "known_findings": 7,
-      "new_findings": [],
-      "total_findings": 7,
+      "new_findings": [
+        {
+          "detail": "endless-summer-hydrangea at nature-hills: 3gal $53.91 is cheaper than 2gal $65.10",
+          "id": "C|endless-summer-hydrangea|nature-hills|2gal|3gal"
+        }
+      ],
+      "total_findings": 8,
       "what": "larger container >10% cheaper than the next smaller one"
     },
     "D_snapshot_value_diff": {
@@ -50,12 +55,12 @@
     "F_stock_consistency": {
       "counts": {
         "latest_rows": 267,
-        "mobile_price_links": 272,
+        "mobile_price_links": 275,
         "pages": 101,
         "retailer_variant_availability": {
           "fast-growing-trees": {
-            "None": 9,
-            "True": 44
+            "None": 10,
+            "True": 46
           },
           "great-garden-plants": {
             "True": 8
@@ -96,11 +101,11 @@
     }
   },
   "freshness": {
-    "cutoff": "2026-12-13T09:32:21.442346+00:00",
+    "cutoff": "2026-12-13T16:58:47.036078+00:00",
     "fresh_window_hours": 48,
     "future_retailers": [],
     "future_rows": [],
-    "newest_row": "2026-12-15T09:32:21.442346+00:00",
+    "newest_row": "2026-12-15T16:58:47.036078+00:00",
     "pairs_fresh": 267,
     "pairs_stale": 15,
     "pairs_total": 282,
@@ -138,86 +143,87 @@
     "stale_at_reporting_retailers": 15,
     "stalest": [
       {
-        "hours": 6009.7,
+        "hours": 6017.1,
         "plant": "sunny-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5896.9,
+        "hours": 5904.3,
         "plant": "hameln-dwarf-fountain-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5466.5,
+        "hours": 5474.0,
         "plant": "miscanthus-morning-light",
         "retailer": "planting-tree"
       },
       {
-        "hours": 4050.0,
+        "hours": 4057.5,
         "plant": "bleeding-heart",
         "retailer": "proven-winners-direct"
       },
       {
-        "hours": 2805.6,
+        "hours": 2813.0,
         "plant": "encore-azalea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 2805.0,
+        "hours": 2812.5,
         "plant": "encore-azalea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 2322.1,
+        "hours": 2329.5,
         "plant": "fire-light-hydrangea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1783.9,
+        "hours": 1791.4,
         "plant": "sunny-knock-out-rose",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1664.2,
+        "hours": 1671.7,
         "plant": "sweetbay-magnolia",
         "retailer": "nature-hills"
       },
       {
-        "hours": 1013.7,
+        "hours": 1021.1,
         "plant": "nandina-heavenly-bamboo",
         "retailer": "planting-tree"
       },
       {
-        "hours": 365.6,
+        "hours": 373.1,
         "plant": "bloomstruck-hydrangea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 365.5,
+        "hours": 373.0,
         "plant": "echinacea-powwow-wild-berry",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 365.5,
+        "hours": 373.0,
         "plant": "vinca-minor",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 365.5,
+        "hours": 372.9,
         "plant": "sedum-angelina",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 365.5,
+        "hours": 372.9,
         "plant": "russian-sage",
         "retailer": "fast-growing-trees"
       }
     ],
     "undated_rows": 0
   },
-  "generated": "2026-12-15T09:36:46.271389+00:00",
+  "generated": "2026-12-15T17:02:24.201322+00:00",
   "notices": [
-    "15 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below"
+    "15 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below",
+    "C_within_retailer_inversion: 1 new lead(s) for the weekly digest"
   ],
   "thresholds": {
     "A_ratio": 2.5,
