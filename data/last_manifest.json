@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T10:56:16.898987+00:00",
+  "timestamp": "2026-12-16T21:30:10.881693+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -930,7 +930,7 @@
       "products_regional": 24,
       "products_priced": 32,
       "products_error": 11,
-      "prices_collected": 58,
+      "prices_collected": 59,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -940,6 +940,7 @@
           "quart": 24.95
         },
         "endless-summer-hydrangea:fast-growing-trees": {
+          "1gal": 32.95,
           "2gal": 54.95,
           "3gal": 93.95
         },
@@ -1186,7 +1187,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 610,
+  "total_prices_collected": 611,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2072,6 +2073,7 @@
       "quart": 24.95
     },
     "endless-summer-hydrangea:fast-growing-trees": {
+      "1gal": 32.95,
       "2gal": 54.95,
       "3gal": 93.95
     },
