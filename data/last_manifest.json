@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T01:55:40.661258+00:00",
+  "timestamp": "2026-12-21T21:21:35.324526+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -894,7 +894,7 @@
       "products_regional": 24,
       "products_priced": 32,
       "products_error": 11,
-      "prices_collected": 54,
+      "prices_collected": 57,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -918,13 +918,13 @@
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
+          "1gal": 32.95,
           "2gal": 51.95,
           "3gal": 82.95,
           "5gal": 133.95,
           "7gal": 223.95
         },
         "nellie-stevens-holly:fast-growing-trees": {
-          "quart": 15.95,
           "1gal": 25.95,
           "3gal": 51.95,
           "5gal": 89.95,
@@ -946,7 +946,8 @@
           "4inch": 24.95,
           "quart": 24.95,
           "1gal": 40.95,
-          "2gal": 48.95
+          "2gal": 48.95,
+          "3gal": 59.95
         },
         "dogwood-tree:fast-growing-trees": {
           "default": 154.95
@@ -961,7 +962,8 @@
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 23.95
+          "1gal": 23.95,
+          "3gal": 49.95
         },
         "big-blue-liriope:fast-growing-trees": {
           "1gal": 24.95
@@ -978,7 +980,8 @@
           "3gal": 40.95
         },
         "purple-fountain-grass:fast-growing-trees": {
-          "1gal": 26.95
+          "1gal": 26.95,
+          "3gal": 42.95
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
@@ -1023,19 +1026,28 @@
       "status": "completed",
       "products_expected": 11,
       "products_found": 10,
-      "products_no_sizes": 2,
+      "products_no_sizes": 0,
       "products_regional": 0,
-      "products_priced": 8,
+      "products_priced": 10,
       "products_error": 1,
-      "prices_collected": 12,
+      "prices_collected": 19,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:proven-winners-direct": {
-          "quart": 17.24,
-          "1gal": 32.24
+          "quart": 22.99,
+          "1gal": 42.99
+        },
+        "little-lime-hydrangea:proven-winners-direct": {
+          "quart": 22.99,
+          "1gal": 42.99
         },
         "incrediball-hydrangea:proven-winners-direct": {
-          "quart": 22.99
+          "quart": 22.99,
+          "1gal": 42.99
+        },
+        "fire-light-hydrangea:proven-winners-direct": {
+          "quart": 22.99,
+          "1gal": 42.99
         },
         "astilbe:proven-winners-direct": {
           "quart": 20.99,
@@ -1043,7 +1055,7 @@
         },
         "heuchera-coral-bells:proven-winners-direct": {
           "quart": 20.99,
-          "0-65-gallon": 24.74
+          "0-65-gallon": 32.99
         },
         "bee-balm:proven-winners-direct": {
           "0-65-gallon": 32.99
@@ -1053,13 +1065,15 @@
           "0-65-gallon": 32.99
         },
         "rose-of-sharon:proven-winners-direct": {
-          "quart": 17.24
+          "quart": 22.99,
+          "1gal": 42.99
         },
         "wine-and-roses-weigela:proven-winners-direct": {
-          "quart": 17.24
+          "quart": 22.99,
+          "1gal": 42.99
         }
       },
-      "health": "degraded"
+      "health": "healthy"
     },
     {
       "retailer_id": "great-garden-plants",
@@ -1074,24 +1088,24 @@
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:great-garden-plants": {
-          "quart": 23.99,
+          "quart": 24.99,
           "1gal": 44.99
         },
         "little-lime-hydrangea:great-garden-plants": {
-          "quart": 23.99
+          "quart": 24.99
         },
         "incrediball-hydrangea:great-garden-plants": {
-          "quart": 23.99,
+          "quart": 24.99,
           "1gal": 44.99
         },
         "fire-light-hydrangea:great-garden-plants": {
-          "quart": 23.99
+          "quart": 24.99
         },
         "emerald-green-arborvitae:great-garden-plants": {
           "1gal": 29.99
         },
         "double-knock-out-rose:great-garden-plants": {
-          "quart": 23.99
+          "quart": 24.99
         }
       },
       "health": "healthy"
@@ -1146,7 +1160,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 594,
+  "total_prices_collected": 604,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2010,13 +2024,13 @@
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
+      "1gal": 32.95,
       "2gal": 51.95,
       "3gal": 82.95,
       "5gal": 133.95,
       "7gal": 223.95
     },
     "nellie-stevens-holly:fast-growing-trees": {
-      "quart": 15.95,
       "1gal": 25.95,
       "3gal": 51.95,
       "5gal": 89.95,
@@ -2038,7 +2052,8 @@
       "4inch": 24.95,
       "quart": 24.95,
       "1gal": 40.95,
-      "2gal": 48.95
+      "2gal": 48.95,
+      "3gal": 59.95
     },
     "dogwood-tree:fast-growing-trees": {
       "default": 154.95
@@ -2053,7 +2068,8 @@
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 23.95
+      "1gal": 23.95,
+      "3gal": 49.95
     },
     "big-blue-liriope:fast-growing-trees": {
       "1gal": 24.95
@@ -2070,7 +2086,8 @@
       "3gal": 40.95
     },
     "purple-fountain-grass:fast-growing-trees": {
-      "1gal": 26.95
+      "1gal": 26.95,
+      "3gal": 42.95
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
@@ -2108,11 +2125,20 @@
       "3gal": 60.95
     },
     "limelight-hydrangea:proven-winners-direct": {
-      "quart": 17.24,
-      "1gal": 32.24
+      "quart": 22.99,
+      "1gal": 42.99
+    },
+    "little-lime-hydrangea:proven-winners-direct": {
+      "quart": 22.99,
+      "1gal": 42.99
     },
     "incrediball-hydrangea:proven-winners-direct": {
-      "quart": 22.99
+      "quart": 22.99,
+      "1gal": 42.99
+    },
+    "fire-light-hydrangea:proven-winners-direct": {
+      "quart": 22.99,
+      "1gal": 42.99
     },
     "astilbe:proven-winners-direct": {
       "quart": 20.99,
@@ -2120,7 +2146,7 @@
     },
     "heuchera-coral-bells:proven-winners-direct": {
       "quart": 20.99,
-      "0-65-gallon": 24.74
+      "0-65-gallon": 32.99
     },
     "bee-balm:proven-winners-direct": {
       "0-65-gallon": 32.99
@@ -2130,30 +2156,32 @@
       "0-65-gallon": 32.99
     },
     "rose-of-sharon:proven-winners-direct": {
-      "quart": 17.24
+      "quart": 22.99,
+      "1gal": 42.99
     },
     "wine-and-roses-weigela:proven-winners-direct": {
-      "quart": 17.24
+      "quart": 22.99,
+      "1gal": 42.99
     },
     "limelight-hydrangea:great-garden-plants": {
-      "quart": 23.99,
+      "quart": 24.99,
       "1gal": 44.99
     },
     "little-lime-hydrangea:great-garden-plants": {
-      "quart": 23.99
+      "quart": 24.99
     },
     "incrediball-hydrangea:great-garden-plants": {
-      "quart": 23.99,
+      "quart": 24.99,
       "1gal": 44.99
     },
     "fire-light-hydrangea:great-garden-plants": {
-      "quart": 23.99
+      "quart": 24.99
     },
     "emerald-green-arborvitae:great-garden-plants": {
       "1gal": 29.99
     },
     "double-knock-out-rose:great-garden-plants": {
-      "quart": 23.99
+      "quart": 24.99
     },
     "honeycrisp-apple-tree:stark-bros": {
       "dwarf-ez-start": 74.99,
@@ -2195,8 +2223,7 @@
   },
   "degraded_retailers": [
     "spring-hill",
-    "fast-growing-trees",
-    "proven-winners-direct"
+    "fast-growing-trees"
   ],
   "pipeline_status": "degraded"
 }
