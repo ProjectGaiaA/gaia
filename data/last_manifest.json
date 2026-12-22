@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T21:21:35.324526+00:00",
+  "timestamp": "2026-12-22T04:09:57.975591+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -894,7 +894,7 @@
       "products_regional": 24,
       "products_priced": 32,
       "products_error": 11,
-      "prices_collected": 57,
+      "prices_collected": 56,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -972,7 +972,6 @@
           "1gal": 45.95
         },
         "blue-rug-juniper:fast-growing-trees": {
-          "2gal": 49.95,
           "3gal": 59.95
         },
         "pink-muhly-grass:fast-growing-trees": {
@@ -1160,7 +1159,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 604,
+  "total_prices_collected": 603,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2078,7 +2077,6 @@
       "1gal": 45.95
     },
     "blue-rug-juniper:fast-growing-trees": {
-      "2gal": 49.95,
       "3gal": 59.95
     },
     "pink-muhly-grass:fast-growing-trees": {
