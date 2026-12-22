@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T04:09:57.975591+00:00",
+  "timestamp": "2026-12-22T19:07:56.809549+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -895,57 +895,73 @@
       "products_priced": 32,
       "products_error": 11,
       "prices_collected": 56,
-      "anomalies": [],
+      "anomalies": [
+        "ANOMALY: endless-summer-hydrangea at fast-growing-trees tier=1gal: $32.95 -> $65.95 (100% change)",
+        "ANOMALY: endless-summer-hydrangea at fast-growing-trees tier=2gal: $54.95 -> $90.95 (66% change)",
+        "ANOMALY: little-lime-hydrangea at fast-growing-trees tier=quart: $35.95 -> $57.95 (61% change)",
+        "ANOMALY: skip-laurel at fast-growing-trees tier=1gal: $32.95 -> $61.95 (88% change)",
+        "ANOMALY: nellie-stevens-holly at fast-growing-trees tier=1gal: $25.95 -> $44.95 (73% change)",
+        "ANOMALY: double-knock-out-rose at fast-growing-trees tier=1gal: $25.95 -> $42.95 (66% change)",
+        "ANOMALY: double-knock-out-rose at fast-growing-trees tier=2gal: $40.95 -> $67.95 (66% change)",
+        "ANOMALY: double-knock-out-rose at fast-growing-trees tier=3gal: $58.95 -> $98.95 (68% change)",
+        "ANOMALY: double-knock-out-rose at fast-growing-trees tier=7gal: $108.95 -> $222.95 (105% change)",
+        "ANOMALY: pink-lemonade-blueberry at fast-growing-trees tier=quart: $24.95 -> $37.95 (52% change)",
+        "ANOMALY: delaware-valley-white-azalea at fast-growing-trees tier=1gal: $23.95 -> $44.95 (88% change)",
+        "ANOMALY: pink-muhly-grass at fast-growing-trees tier=1gal: $22.95 -> $35.95 (57% change)",
+        "ANOMALY: autumn-royalty-encore-azalea at fast-growing-trees tier=1gal: $34.95 -> $66.95 (92% change)",
+        "ANOMALY: autumn-angel-encore-azalea at fast-growing-trees tier=1gal: $33.95 -> $67.95 (100% change)",
+        "ANOMALY: autumn-angel-encore-azalea at fast-growing-trees tier=3gal: $60.95 -> $97.95 (61% change)"
+      ],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
           "quart": 33.95
         },
         "nikko-blue-hydrangea:fast-growing-trees": {
-          "quart": 24.95
+          "quart": 36.95
         },
         "endless-summer-hydrangea:fast-growing-trees": {
-          "1gal": 32.95,
-          "2gal": 54.95,
-          "3gal": 93.95
+          "1gal": 65.95,
+          "2gal": 90.95,
+          "3gal": 122.95
         },
         "summer-crush-hydrangea:fast-growing-trees": {
-          "3gal": 77.95
+          "3gal": 89.95
         },
         "little-lime-hydrangea:fast-growing-trees": {
-          "quart": 35.95
+          "quart": 57.95
         },
         "incrediball-hydrangea:fast-growing-trees": {
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
-          "1gal": 32.95,
-          "2gal": 51.95,
-          "3gal": 82.95,
+          "1gal": 61.95,
+          "2gal": 67.95,
+          "3gal": 91.95,
           "5gal": 133.95,
           "7gal": 223.95
         },
         "nellie-stevens-holly:fast-growing-trees": {
-          "1gal": 25.95,
-          "3gal": 51.95,
-          "5gal": 89.95,
+          "1gal": 44.95,
+          "3gal": 65.95,
+          "5gal": 96.95,
           "7gal": 169.95
         },
         "double-knock-out-rose:fast-growing-trees": {
-          "1gal": 25.95,
-          "2gal": 40.95,
-          "3gal": 58.95,
-          "7gal": 108.95
+          "1gal": 42.95,
+          "2gal": 67.95,
+          "3gal": 98.95,
+          "7gal": 222.95
         },
         "white-knock-out-rose:fast-growing-trees": {
-          "1gal": 38.95
+          "1gal": 51.95
         },
         "duke-blueberry:fast-growing-trees": {
-          "default": 51.95
+          "default": 63.95
         },
         "pink-lemonade-blueberry:fast-growing-trees": {
-          "4inch": 24.95,
-          "quart": 24.95,
-          "1gal": 40.95,
+          "4inch": 36.95,
+          "quart": 37.95,
+          "1gal": 48.95,
           "2gal": 48.95,
           "3gal": 59.95
         },
@@ -953,30 +969,30 @@
           "default": 154.95
         },
         "crape-myrtle:fast-growing-trees": {
-          "1-2ft-multistem": 64.95,
-          "3-4ft-multistem": 105.95,
-          "4-5ft-multistem": 140.95,
-          "5-6ft-multistem": 176.95
+          "1-2ft-multistem": 82.95,
+          "3-4ft-multistem": 127.95,
+          "4-5ft-multistem": 172.95,
+          "5-6ft-multistem": 217.95
         },
         "pjm-rhododendron:fast-growing-trees": {
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 23.95,
-          "3gal": 49.95
+          "1gal": 44.95,
+          "3gal": 58.95
         },
         "big-blue-liriope:fast-growing-trees": {
-          "1gal": 24.95
+          "1gal": 34.95
         },
         "ajuga-chocolate-chip:fast-growing-trees": {
-          "1gal": 45.95
+          "1gal": 54.95
         },
         "blue-rug-juniper:fast-growing-trees": {
-          "3gal": 59.95
+          "3gal": 78.95
         },
         "pink-muhly-grass:fast-growing-trees": {
-          "1gal": 22.95,
-          "3gal": 40.95
+          "1gal": 35.95,
+          "3gal": 54.95
         },
         "purple-fountain-grass:fast-growing-trees": {
           "1gal": 26.95,
@@ -989,33 +1005,33 @@
           "3gal": 50.95
         },
         "astilbe:fast-growing-trees": {
-          "default": 32.95
+          "default": 39.95
         },
         "heuchera-coral-bells:fast-growing-trees": {
-          "default": 56.95
+          "default": 66.95
         },
         "happy-returns-daylily:fast-growing-trees": {
-          "default": 27.95
+          "default": 31.95
         },
         "catmint-walkers-low:fast-growing-trees": {
           "quart": 13.95
         },
         "wine-and-roses-weigela:fast-growing-trees": {
-          "1gal": 39.95
+          "1gal": 56.95
         },
         "gardenia-frost-proof:fast-growing-trees": {
-          "1gal": 23.95,
-          "3gal": 45.95
+          "1gal": 27.95,
+          "3gal": 55.95
         },
         "autumn-royalty-encore-azalea:fast-growing-trees": {
-          "1gal": 34.95
+          "1gal": 66.95
         },
         "autumn-twist-encore-azalea:fast-growing-trees": {
-          "1gal": 34.95
+          "1gal": 44.95
         },
         "autumn-angel-encore-azalea:fast-growing-trees": {
-          "1gal": 33.95,
-          "3gal": 60.95
+          "1gal": 67.95,
+          "3gal": 97.95
         }
       },
       "health": "degraded"
@@ -1160,8 +1176,24 @@
     }
   ],
   "total_prices_collected": 603,
-  "total_anomalies": 0,
-  "anomalies": [],
+  "total_anomalies": 15,
+  "anomalies": [
+    "ANOMALY: endless-summer-hydrangea at fast-growing-trees tier=1gal: $32.95 -> $65.95 (100% change)",
+    "ANOMALY: endless-summer-hydrangea at fast-growing-trees tier=2gal: $54.95 -> $90.95 (66% change)",
+    "ANOMALY: little-lime-hydrangea at fast-growing-trees tier=quart: $35.95 -> $57.95 (61% change)",
+    "ANOMALY: skip-laurel at fast-growing-trees tier=1gal: $32.95 -> $61.95 (88% change)",
+    "ANOMALY: nellie-stevens-holly at fast-growing-trees tier=1gal: $25.95 -> $44.95 (73% change)",
+    "ANOMALY: double-knock-out-rose at fast-growing-trees tier=1gal: $25.95 -> $42.95 (66% change)",
+    "ANOMALY: double-knock-out-rose at fast-growing-trees tier=2gal: $40.95 -> $67.95 (66% change)",
+    "ANOMALY: double-knock-out-rose at fast-growing-trees tier=3gal: $58.95 -> $98.95 (68% change)",
+    "ANOMALY: double-knock-out-rose at fast-growing-trees tier=7gal: $108.95 -> $222.95 (105% change)",
+    "ANOMALY: pink-lemonade-blueberry at fast-growing-trees tier=quart: $24.95 -> $37.95 (52% change)",
+    "ANOMALY: delaware-valley-white-azalea at fast-growing-trees tier=1gal: $23.95 -> $44.95 (88% change)",
+    "ANOMALY: pink-muhly-grass at fast-growing-trees tier=1gal: $22.95 -> $35.95 (57% change)",
+    "ANOMALY: autumn-royalty-encore-azalea at fast-growing-trees tier=1gal: $34.95 -> $66.95 (92% change)",
+    "ANOMALY: autumn-angel-encore-azalea at fast-growing-trees tier=1gal: $33.95 -> $67.95 (100% change)",
+    "ANOMALY: autumn-angel-encore-azalea at fast-growing-trees tier=3gal: $60.95 -> $97.95 (61% change)"
+  ],
   "prices": {
     "limelight-hydrangea:nature-hills": {
       "quart": 26.99
@@ -2006,51 +2038,51 @@
       "quart": 33.95
     },
     "nikko-blue-hydrangea:fast-growing-trees": {
-      "quart": 24.95
+      "quart": 36.95
     },
     "endless-summer-hydrangea:fast-growing-trees": {
-      "1gal": 32.95,
-      "2gal": 54.95,
-      "3gal": 93.95
+      "1gal": 65.95,
+      "2gal": 90.95,
+      "3gal": 122.95
     },
     "summer-crush-hydrangea:fast-growing-trees": {
-      "3gal": 77.95
+      "3gal": 89.95
     },
     "little-lime-hydrangea:fast-growing-trees": {
-      "quart": 35.95
+      "quart": 57.95
     },
     "incrediball-hydrangea:fast-growing-trees": {
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
-      "1gal": 32.95,
-      "2gal": 51.95,
-      "3gal": 82.95,
+      "1gal": 61.95,
+      "2gal": 67.95,
+      "3gal": 91.95,
       "5gal": 133.95,
       "7gal": 223.95
     },
     "nellie-stevens-holly:fast-growing-trees": {
-      "1gal": 25.95,
-      "3gal": 51.95,
-      "5gal": 89.95,
+      "1gal": 44.95,
+      "3gal": 65.95,
+      "5gal": 96.95,
       "7gal": 169.95
     },
     "double-knock-out-rose:fast-growing-trees": {
-      "1gal": 25.95,
-      "2gal": 40.95,
-      "3gal": 58.95,
-      "7gal": 108.95
+      "1gal": 42.95,
+      "2gal": 67.95,
+      "3gal": 98.95,
+      "7gal": 222.95
     },
     "white-knock-out-rose:fast-growing-trees": {
-      "1gal": 38.95
+      "1gal": 51.95
     },
     "duke-blueberry:fast-growing-trees": {
-      "default": 51.95
+      "default": 63.95
     },
     "pink-lemonade-blueberry:fast-growing-trees": {
-      "4inch": 24.95,
-      "quart": 24.95,
-      "1gal": 40.95,
+      "4inch": 36.95,
+      "quart": 37.95,
+      "1gal": 48.95,
       "2gal": 48.95,
       "3gal": 59.95
     },
@@ -2058,30 +2090,30 @@
       "default": 154.95
     },
     "crape-myrtle:fast-growing-trees": {
-      "1-2ft-multistem": 64.95,
-      "3-4ft-multistem": 105.95,
-      "4-5ft-multistem": 140.95,
-      "5-6ft-multistem": 176.95
+      "1-2ft-multistem": 82.95,
+      "3-4ft-multistem": 127.95,
+      "4-5ft-multistem": 172.95,
+      "5-6ft-multistem": 217.95
     },
     "pjm-rhododendron:fast-growing-trees": {
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 23.95,
-      "3gal": 49.95
+      "1gal": 44.95,
+      "3gal": 58.95
     },
     "big-blue-liriope:fast-growing-trees": {
-      "1gal": 24.95
+      "1gal": 34.95
     },
     "ajuga-chocolate-chip:fast-growing-trees": {
-      "1gal": 45.95
+      "1gal": 54.95
     },
     "blue-rug-juniper:fast-growing-trees": {
-      "3gal": 59.95
+      "3gal": 78.95
     },
     "pink-muhly-grass:fast-growing-trees": {
-      "1gal": 22.95,
-      "3gal": 40.95
+      "1gal": 35.95,
+      "3gal": 54.95
     },
     "purple-fountain-grass:fast-growing-trees": {
       "1gal": 26.95,
@@ -2094,33 +2126,33 @@
       "3gal": 50.95
     },
     "astilbe:fast-growing-trees": {
-      "default": 32.95
+      "default": 39.95
     },
     "heuchera-coral-bells:fast-growing-trees": {
-      "default": 56.95
+      "default": 66.95
     },
     "happy-returns-daylily:fast-growing-trees": {
-      "default": 27.95
+      "default": 31.95
     },
     "catmint-walkers-low:fast-growing-trees": {
       "quart": 13.95
     },
     "wine-and-roses-weigela:fast-growing-trees": {
-      "1gal": 39.95
+      "1gal": 56.95
     },
     "gardenia-frost-proof:fast-growing-trees": {
-      "1gal": 23.95,
-      "3gal": 45.95
+      "1gal": 27.95,
+      "3gal": 55.95
     },
     "autumn-royalty-encore-azalea:fast-growing-trees": {
-      "1gal": 34.95
+      "1gal": 66.95
     },
     "autumn-twist-encore-azalea:fast-growing-trees": {
-      "1gal": 34.95
+      "1gal": 44.95
     },
     "autumn-angel-encore-azalea:fast-growing-trees": {
-      "1gal": 33.95,
-      "3gal": 60.95
+      "1gal": 67.95,
+      "3gal": 97.95
     },
     "limelight-hydrangea:proven-winners-direct": {
       "quart": 22.99,

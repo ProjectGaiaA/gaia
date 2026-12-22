@@ -59,8 +59,7 @@
         "pages": 101,
         "retailer_variant_availability": {
           "fast-growing-trees": {
-            "None": 9,
-            "True": 42
+            "True": 51
           },
           "great-garden-plants": {
             "True": 8
@@ -101,11 +100,11 @@
     }
   },
   "freshness": {
-    "cutoff": "2026-12-20T04:09:57.974030+00:00",
+    "cutoff": "2026-12-20T19:07:56.807862+00:00",
     "fresh_window_hours": 48,
     "future_retailers": [],
     "future_rows": [],
-    "newest_row": "2026-12-22T04:09:57.974030+00:00",
+    "newest_row": "2026-12-22T19:07:56.807862+00:00",
     "pairs_fresh": 253,
     "pairs_stale": 29,
     "pairs_total": 282,
@@ -143,109 +142,109 @@
     "stale_at_reporting_retailers": 29,
     "stalest": [
       {
-        "hours": 6172.3,
+        "hours": 6187.3,
         "plant": "sunny-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 6059.5,
+        "hours": 6074.5,
         "plant": "hameln-dwarf-fountain-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5629.2,
+        "hours": 5644.1,
         "plant": "miscanthus-morning-light",
         "retailer": "planting-tree"
       },
       {
-        "hours": 4212.7,
+        "hours": 4227.6,
         "plant": "bleeding-heart",
         "retailer": "proven-winners-direct"
       },
       {
-        "hours": 2968.2,
+        "hours": 2983.2,
         "plant": "encore-azalea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 2967.7,
+        "hours": 2982.6,
         "plant": "encore-azalea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 2484.7,
+        "hours": 2499.7,
         "plant": "fire-light-hydrangea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1946.6,
+        "hours": 1961.5,
         "plant": "sunny-knock-out-rose",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1826.9,
+        "hours": 1841.8,
         "plant": "sweetbay-magnolia",
         "retailer": "nature-hills"
       },
       {
-        "hours": 1176.3,
+        "hours": 1191.3,
         "plant": "nandina-heavenly-bamboo",
         "retailer": "planting-tree"
       },
       {
-        "hours": 528.2,
+        "hours": 543.2,
         "plant": "bloomstruck-hydrangea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 528.1,
+        "hours": 543.1,
         "plant": "echinacea-powwow-wild-berry",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 528.1,
+        "hours": 543.1,
         "plant": "vinca-minor",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 528.1,
+        "hours": 543.1,
         "plant": "sedum-angelina",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 528.1,
+        "hours": 543.1,
         "plant": "russian-sage",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 185.5,
+        "hours": 200.4,
         "plant": "coral-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 121.4,
+        "hours": 136.4,
         "plant": "bartlett-pear-tree",
         "retailer": "spring-hill"
       },
       {
-        "hours": 121.4,
+        "hours": 136.3,
         "plant": "tamukeyama-japanese-maple",
         "retailer": "spring-hill"
       },
       {
-        "hours": 121.4,
+        "hours": 136.3,
         "plant": "double-knock-out-rose",
         "retailer": "spring-hill"
       },
       {
-        "hours": 121.3,
+        "hours": 136.3,
         "plant": "pink-knock-out-rose",
         "retailer": "spring-hill"
       }
     ],
     "undated_rows": 0
   },
-  "generated": "2026-12-22T04:14:14.412573+00:00",
+  "generated": "2026-12-22T19:11:35.891968+00:00",
   "notices": [
     "29 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below",
     "C_within_retailer_inversion: 1 new lead(s) for the weekly digest"
