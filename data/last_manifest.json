@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T02:52:50.484859+00:00",
+  "timestamp": "2026-12-23T19:00:21.569405+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -889,11 +889,11 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 54,
-      "products_no_sizes": 21,
-      "products_regional": 21,
-      "products_priced": 33,
-      "products_error": 13,
+      "products_found": 56,
+      "products_no_sizes": 24,
+      "products_regional": 24,
+      "products_priced": 32,
+      "products_error": 11,
       "prices_collected": 53,
       "anomalies": [],
       "price_records": {
@@ -918,7 +918,6 @@
           "quart": 56.95
         },
         "skip-laurel:fast-growing-trees": {
-          "1gal": 61.95,
           "2gal": 67.95,
           "3gal": 91.95,
           "5gal": 133.95,
@@ -943,10 +942,10 @@
           "default": 63.95
         },
         "pink-lemonade-blueberry:fast-growing-trees": {
-          "2gal": 51.95
-        },
-        "sunshine-blue-blueberry:fast-growing-trees": {
-          "2gal": 34.95
+          "4inch": 36.95,
+          "quart": 37.95,
+          "1gal": 48.95,
+          "2gal": 48.95
         },
         "dogwood-tree:fast-growing-trees": {
           "default": 154.95
@@ -961,8 +960,7 @@
           "default": 136.95
         },
         "delaware-valley-white-azalea:fast-growing-trees": {
-          "1gal": 44.95,
-          "3gal": 58.95
+          "1gal": 44.95
         },
         "big-blue-liriope:fast-growing-trees": {
           "1gal": 34.95
@@ -978,8 +976,7 @@
           "3gal": 54.95
         },
         "purple-fountain-grass:fast-growing-trees": {
-          "1gal": 26.95,
-          "3gal": 42.95
+          "1gal": 26.95
         },
         "blue-fescue-elijah-blue:fast-growing-trees": {
           "1gal": 48.95
@@ -1007,7 +1004,8 @@
           "3gal": 55.95
         },
         "autumn-royalty-encore-azalea:fast-growing-trees": {
-          "1gal": 66.95
+          "1gal": 66.95,
+          "3gal": 87.95
         },
         "autumn-twist-encore-azalea:fast-growing-trees": {
           "1gal": 44.95
@@ -1028,7 +1026,7 @@
       "products_regional": 0,
       "products_priced": 10,
       "products_error": 1,
-      "prices_collected": 19,
+      "prices_collected": 25,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:proven-winners-direct": {
@@ -1048,19 +1046,25 @@
           "1gal": 42.99
         },
         "astilbe:proven-winners-direct": {
-          "quart": 20.99,
-          "1gal": 37.99
+          "0-65-gallon": 32.99,
+          "1gal": 37.99,
+          "ship-week-18-may-3rd-may-7th-0-65-gallon": 32.99,
+          "ship-week-20-may-17th-may-21st-0-65-gallon": 32.99
         },
         "heuchera-coral-bells:proven-winners-direct": {
-          "quart": 20.99,
-          "0-65-gallon": 32.99
+          "0-65-gallon": 32.99,
+          "ship-week-16-april-19th-april-23rd-0-65-gallon": 32.99,
+          "ship-week-18-may-3rd-may-7th-0-65-gallon": 32.99,
+          "ship-week-20-may-17th-may-21st-0-65-gallon": 32.99
         },
         "bee-balm:proven-winners-direct": {
           "0-65-gallon": 32.99
         },
         "russian-sage:proven-winners-direct": {
-          "quart": 20.99,
-          "0-65-gallon": 32.99
+          "0-65-gallon": 32.99,
+          "ship-week-16-april-19th-april-23rd-0-65-gallon": 32.99,
+          "ship-week-18-may-3rd-may-7th-0-65-gallon": 32.99,
+          "ship-week-20-may-17th-may-21st-0-65-gallon": 32.99
         },
         "rose-of-sharon:proven-winners-direct": {
           "quart": 22.99,
@@ -1158,7 +1162,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 600,
+  "total_prices_collected": 606,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2022,7 +2026,6 @@
       "quart": 56.95
     },
     "skip-laurel:fast-growing-trees": {
-      "1gal": 61.95,
       "2gal": 67.95,
       "3gal": 91.95,
       "5gal": 133.95,
@@ -2047,10 +2050,10 @@
       "default": 63.95
     },
     "pink-lemonade-blueberry:fast-growing-trees": {
-      "2gal": 51.95
-    },
-    "sunshine-blue-blueberry:fast-growing-trees": {
-      "2gal": 34.95
+      "4inch": 36.95,
+      "quart": 37.95,
+      "1gal": 48.95,
+      "2gal": 48.95
     },
     "dogwood-tree:fast-growing-trees": {
       "default": 154.95
@@ -2065,8 +2068,7 @@
       "default": 136.95
     },
     "delaware-valley-white-azalea:fast-growing-trees": {
-      "1gal": 44.95,
-      "3gal": 58.95
+      "1gal": 44.95
     },
     "big-blue-liriope:fast-growing-trees": {
       "1gal": 34.95
@@ -2082,8 +2084,7 @@
       "3gal": 54.95
     },
     "purple-fountain-grass:fast-growing-trees": {
-      "1gal": 26.95,
-      "3gal": 42.95
+      "1gal": 26.95
     },
     "blue-fescue-elijah-blue:fast-growing-trees": {
       "1gal": 48.95
@@ -2111,7 +2112,8 @@
       "3gal": 55.95
     },
     "autumn-royalty-encore-azalea:fast-growing-trees": {
-      "1gal": 66.95
+      "1gal": 66.95,
+      "3gal": 87.95
     },
     "autumn-twist-encore-azalea:fast-growing-trees": {
       "1gal": 44.95
@@ -2137,19 +2139,25 @@
       "1gal": 42.99
     },
     "astilbe:proven-winners-direct": {
-      "quart": 20.99,
-      "1gal": 37.99
+      "0-65-gallon": 32.99,
+      "1gal": 37.99,
+      "ship-week-18-may-3rd-may-7th-0-65-gallon": 32.99,
+      "ship-week-20-may-17th-may-21st-0-65-gallon": 32.99
     },
     "heuchera-coral-bells:proven-winners-direct": {
-      "quart": 20.99,
-      "0-65-gallon": 32.99
+      "0-65-gallon": 32.99,
+      "ship-week-16-april-19th-april-23rd-0-65-gallon": 32.99,
+      "ship-week-18-may-3rd-may-7th-0-65-gallon": 32.99,
+      "ship-week-20-may-17th-may-21st-0-65-gallon": 32.99
     },
     "bee-balm:proven-winners-direct": {
       "0-65-gallon": 32.99
     },
     "russian-sage:proven-winners-direct": {
-      "quart": 20.99,
-      "0-65-gallon": 32.99
+      "0-65-gallon": 32.99,
+      "ship-week-16-april-19th-april-23rd-0-65-gallon": 32.99,
+      "ship-week-18-may-3rd-may-7th-0-65-gallon": 32.99,
+      "ship-week-20-may-17th-may-21st-0-65-gallon": 32.99
     },
     "rose-of-sharon:proven-winners-direct": {
       "quart": 22.99,
