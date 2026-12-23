@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T19:07:56.809549+00:00",
+  "timestamp": "2026-12-23T02:52:50.484859+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -889,29 +889,13 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 56,
-      "products_no_sizes": 24,
-      "products_regional": 24,
-      "products_priced": 32,
-      "products_error": 11,
-      "prices_collected": 56,
-      "anomalies": [
-        "ANOMALY: endless-summer-hydrangea at fast-growing-trees tier=1gal: $32.95 -> $65.95 (100% change)",
-        "ANOMALY: endless-summer-hydrangea at fast-growing-trees tier=2gal: $54.95 -> $90.95 (66% change)",
-        "ANOMALY: little-lime-hydrangea at fast-growing-trees tier=quart: $35.95 -> $57.95 (61% change)",
-        "ANOMALY: skip-laurel at fast-growing-trees tier=1gal: $32.95 -> $61.95 (88% change)",
-        "ANOMALY: nellie-stevens-holly at fast-growing-trees tier=1gal: $25.95 -> $44.95 (73% change)",
-        "ANOMALY: double-knock-out-rose at fast-growing-trees tier=1gal: $25.95 -> $42.95 (66% change)",
-        "ANOMALY: double-knock-out-rose at fast-growing-trees tier=2gal: $40.95 -> $67.95 (66% change)",
-        "ANOMALY: double-knock-out-rose at fast-growing-trees tier=3gal: $58.95 -> $98.95 (68% change)",
-        "ANOMALY: double-knock-out-rose at fast-growing-trees tier=7gal: $108.95 -> $222.95 (105% change)",
-        "ANOMALY: pink-lemonade-blueberry at fast-growing-trees tier=quart: $24.95 -> $37.95 (52% change)",
-        "ANOMALY: delaware-valley-white-azalea at fast-growing-trees tier=1gal: $23.95 -> $44.95 (88% change)",
-        "ANOMALY: pink-muhly-grass at fast-growing-trees tier=1gal: $22.95 -> $35.95 (57% change)",
-        "ANOMALY: autumn-royalty-encore-azalea at fast-growing-trees tier=1gal: $34.95 -> $66.95 (92% change)",
-        "ANOMALY: autumn-angel-encore-azalea at fast-growing-trees tier=1gal: $33.95 -> $67.95 (100% change)",
-        "ANOMALY: autumn-angel-encore-azalea at fast-growing-trees tier=3gal: $60.95 -> $97.95 (61% change)"
-      ],
+      "products_found": 54,
+      "products_no_sizes": 21,
+      "products_regional": 21,
+      "products_priced": 33,
+      "products_error": 13,
+      "prices_collected": 53,
+      "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
           "quart": 33.95
@@ -959,11 +943,10 @@
           "default": 63.95
         },
         "pink-lemonade-blueberry:fast-growing-trees": {
-          "4inch": 36.95,
-          "quart": 37.95,
-          "1gal": 48.95,
-          "2gal": 48.95,
-          "3gal": 59.95
+          "2gal": 51.95
+        },
+        "sunshine-blue-blueberry:fast-growing-trees": {
+          "2gal": 34.95
         },
         "dogwood-tree:fast-growing-trees": {
           "default": 154.95
@@ -1175,25 +1158,9 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 603,
-  "total_anomalies": 15,
-  "anomalies": [
-    "ANOMALY: endless-summer-hydrangea at fast-growing-trees tier=1gal: $32.95 -> $65.95 (100% change)",
-    "ANOMALY: endless-summer-hydrangea at fast-growing-trees tier=2gal: $54.95 -> $90.95 (66% change)",
-    "ANOMALY: little-lime-hydrangea at fast-growing-trees tier=quart: $35.95 -> $57.95 (61% change)",
-    "ANOMALY: skip-laurel at fast-growing-trees tier=1gal: $32.95 -> $61.95 (88% change)",
-    "ANOMALY: nellie-stevens-holly at fast-growing-trees tier=1gal: $25.95 -> $44.95 (73% change)",
-    "ANOMALY: double-knock-out-rose at fast-growing-trees tier=1gal: $25.95 -> $42.95 (66% change)",
-    "ANOMALY: double-knock-out-rose at fast-growing-trees tier=2gal: $40.95 -> $67.95 (66% change)",
-    "ANOMALY: double-knock-out-rose at fast-growing-trees tier=3gal: $58.95 -> $98.95 (68% change)",
-    "ANOMALY: double-knock-out-rose at fast-growing-trees tier=7gal: $108.95 -> $222.95 (105% change)",
-    "ANOMALY: pink-lemonade-blueberry at fast-growing-trees tier=quart: $24.95 -> $37.95 (52% change)",
-    "ANOMALY: delaware-valley-white-azalea at fast-growing-trees tier=1gal: $23.95 -> $44.95 (88% change)",
-    "ANOMALY: pink-muhly-grass at fast-growing-trees tier=1gal: $22.95 -> $35.95 (57% change)",
-    "ANOMALY: autumn-royalty-encore-azalea at fast-growing-trees tier=1gal: $34.95 -> $66.95 (92% change)",
-    "ANOMALY: autumn-angel-encore-azalea at fast-growing-trees tier=1gal: $33.95 -> $67.95 (100% change)",
-    "ANOMALY: autumn-angel-encore-azalea at fast-growing-trees tier=3gal: $60.95 -> $97.95 (61% change)"
-  ],
+  "total_prices_collected": 600,
+  "total_anomalies": 0,
+  "anomalies": [],
   "prices": {
     "limelight-hydrangea:nature-hills": {
       "quart": 26.99
@@ -2080,11 +2047,10 @@
       "default": 63.95
     },
     "pink-lemonade-blueberry:fast-growing-trees": {
-      "4inch": 36.95,
-      "quart": 37.95,
-      "1gal": 48.95,
-      "2gal": 48.95,
-      "3gal": 59.95
+      "2gal": 51.95
+    },
+    "sunshine-blue-blueberry:fast-growing-trees": {
+      "2gal": 34.95
     },
     "dogwood-tree:fast-growing-trees": {
       "default": 154.95
