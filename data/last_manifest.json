@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T02:51:43.898198+00:00",
+  "timestamp": "2026-12-25T18:46:39.202121+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -889,12 +889,12 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 54,
-      "products_no_sizes": 21,
-      "products_regional": 21,
-      "products_priced": 33,
-      "products_error": 13,
-      "prices_collected": 51,
+      "products_found": 56,
+      "products_no_sizes": 24,
+      "products_regional": 24,
+      "products_priced": 32,
+      "products_error": 11,
+      "prices_collected": 53,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -942,10 +942,10 @@
           "default": 63.95
         },
         "pink-lemonade-blueberry:fast-growing-trees": {
-          "2gal": 51.95
-        },
-        "sunshine-blue-blueberry:fast-growing-trees": {
-          "2gal": 34.95
+          "4inch": 36.95,
+          "quart": 37.95,
+          "1gal": 48.95,
+          "2gal": 48.95
         },
         "dogwood-tree:fast-growing-trees": {
           "default": 154.95
@@ -1162,7 +1162,7 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 604,
+  "total_prices_collected": 606,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2050,10 +2050,10 @@
       "default": 63.95
     },
     "pink-lemonade-blueberry:fast-growing-trees": {
-      "2gal": 51.95
-    },
-    "sunshine-blue-blueberry:fast-growing-trees": {
-      "2gal": 34.95
+      "4inch": 36.95,
+      "quart": 37.95,
+      "1gal": 48.95,
+      "2gal": 48.95
     },
     "dogwood-tree:fast-growing-trees": {
       "default": 154.95
