@@ -1,6 +1,6 @@
 {
   "alarms": [
-    "B_two_nursery_pairs examined only 69 two-nursery tiers (floor 70) \u2014 the check may be looking at the wrong thing"
+    "B_two_nursery_pairs examined only 67 two-nursery tiers (floor 70) \u2014 the check may be looking at the wrong thing"
   ],
   "audit": "nightly_offline",
   "audits": {
@@ -14,7 +14,7 @@
       "what": "same plant+size at 3+ nurseries, >=2.5x off the median of the others"
     },
     "B_two_nursery_pairs": {
-      "denominator": 69,
+      "denominator": 67,
       "denominator_floor": 70,
       "denominator_unit": "two-nursery tiers",
       "known_findings": 0,
@@ -23,7 +23,7 @@
       "what": "same plant+size at exactly 2 nurseries, >=2.5x apart"
     },
     "C_within_retailer_inversion": {
-      "denominator": 177,
+      "denominator": 174,
       "denominator_floor": 90,
       "denominator_unit": "adjacent container pairs",
       "known_findings": 7,
@@ -46,7 +46,7 @@
       "what": "a price that moved to a different size label since the previous run"
     },
     "E_cross_page_agreement": {
-      "denominator": 543,
+      "denominator": 530,
       "denominator_floor": 280,
       "denominator_unit": "cross-page price quotes",
       "known_findings": 0,
@@ -57,22 +57,22 @@
     "F_stock_consistency": {
       "counts": {
         "latest_rows": 254,
-        "mobile_price_links": 289,
+        "mobile_price_links": 256,
         "pages": 101,
         "retailer_variant_availability": {
           "fast-growing-trees": {
-            "True": 49
+            "True": 46
           },
           "great-garden-plants": {
             "True": 8
           },
           "nature-hills": {
-            "False": 43,
-            "True": 104
+            "False": 75,
+            "True": 72
           },
           "planting-tree": {
-            "False": 166,
-            "True": 146
+            "False": 168,
+            "True": 144
           },
           "proven-winners-direct": {
             "False": 5,
@@ -87,9 +87,9 @@
           }
         },
         "retailers_all_unknown_stock": [],
-        "schema_instock_pages": 92,
-        "sold_out_price_cells": 236,
-        "sold_out_rows": 49,
+        "schema_instock_pages": 89,
+        "sold_out_price_cells": 270,
+        "sold_out_rows": 60,
         "table_rows": 271
       },
       "denominator": 271,
@@ -102,11 +102,11 @@
     }
   },
   "freshness": {
-    "cutoff": "2026-12-24T02:47:50.258427+00:00",
+    "cutoff": "2026-12-24T18:04:45.236701+00:00",
     "fresh_window_hours": 48,
     "future_retailers": [],
     "future_rows": [],
-    "newest_row": "2026-12-26T02:47:50.258427+00:00",
+    "newest_row": "2026-12-26T18:04:45.236701+00:00",
     "pairs_fresh": 254,
     "pairs_stale": 28,
     "pairs_total": 282,
@@ -144,109 +144,109 @@
     "stale_at_reporting_retailers": 28,
     "stalest": [
       {
-        "hours": 6266.9,
+        "hours": 6282.2,
         "plant": "sunny-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 6154.1,
+        "hours": 6169.4,
         "plant": "hameln-dwarf-fountain-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5723.8,
+        "hours": 5739.1,
         "plant": "miscanthus-morning-light",
         "retailer": "planting-tree"
       },
       {
-        "hours": 4307.3,
+        "hours": 4322.6,
         "plant": "bleeding-heart",
         "retailer": "proven-winners-direct"
       },
       {
-        "hours": 3062.8,
+        "hours": 3078.1,
         "plant": "encore-azalea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 3062.3,
+        "hours": 3077.6,
         "plant": "encore-azalea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 2579.3,
+        "hours": 2594.6,
         "plant": "fire-light-hydrangea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 2041.2,
+        "hours": 2056.5,
         "plant": "sunny-knock-out-rose",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1921.5,
+        "hours": 1936.8,
         "plant": "sweetbay-magnolia",
         "retailer": "nature-hills"
       },
       {
-        "hours": 1270.9,
+        "hours": 1286.2,
         "plant": "nandina-heavenly-bamboo",
         "retailer": "planting-tree"
       },
       {
-        "hours": 622.9,
+        "hours": 638.2,
         "plant": "bloomstruck-hydrangea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 622.8,
+        "hours": 638.1,
         "plant": "echinacea-powwow-wild-berry",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 622.8,
+        "hours": 638.1,
         "plant": "vinca-minor",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 622.8,
+        "hours": 638.0,
         "plant": "sedum-angelina",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 622.7,
+        "hours": 638.0,
         "plant": "russian-sage",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 280.1,
+        "hours": 295.4,
         "plant": "coral-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 216.0,
+        "hours": 231.3,
         "plant": "bartlett-pear-tree",
         "retailer": "spring-hill"
       },
       {
-        "hours": 216.0,
+        "hours": 231.3,
         "plant": "tamukeyama-japanese-maple",
         "retailer": "spring-hill"
       },
       {
-        "hours": 216.0,
+        "hours": 231.3,
         "plant": "double-knock-out-rose",
         "retailer": "spring-hill"
       },
       {
-        "hours": 216.0,
+        "hours": 231.3,
         "plant": "pink-knock-out-rose",
         "retailer": "spring-hill"
       }
     ],
     "undated_rows": 0
   },
-  "generated": "2026-12-26T02:51:53.231760+00:00",
+  "generated": "2026-12-26T18:09:15.685315+00:00",
   "notices": [
     "28 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below",
     "C_within_retailer_inversion: 1 new lead(s) for the weekly digest"
