@@ -1,7 +1,5 @@
 {
-  "alarms": [
-    "B_two_nursery_pairs examined only 69 two-nursery tiers (floor 70) \u2014 the check may be looking at the wrong thing"
-  ],
+  "alarms": [],
   "audit": "nightly_offline",
   "audits": {
     "A_cross_retailer": {
@@ -14,7 +12,7 @@
       "what": "same plant+size at 3+ nurseries, >=2.5x off the median of the others"
     },
     "B_two_nursery_pairs": {
-      "denominator": 69,
+      "denominator": 71,
       "denominator_floor": 70,
       "denominator_unit": "two-nursery tiers",
       "known_findings": 0,
@@ -23,7 +21,7 @@
       "what": "same plant+size at exactly 2 nurseries, >=2.5x apart"
     },
     "C_within_retailer_inversion": {
-      "denominator": 177,
+      "denominator": 181,
       "denominator_floor": 90,
       "denominator_unit": "adjacent container pairs",
       "known_findings": 7,
@@ -57,11 +55,11 @@
     "F_stock_consistency": {
       "counts": {
         "latest_rows": 254,
-        "mobile_price_links": 257,
+        "mobile_price_links": 260,
         "pages": 101,
         "retailer_variant_availability": {
           "fast-growing-trees": {
-            "True": 49
+            "True": 53
           },
           "great-garden-plants": {
             "True": 8
@@ -102,11 +100,11 @@
     }
   },
   "freshness": {
-    "cutoff": "2026-12-25T02:18:49.418374+00:00",
+    "cutoff": "2026-12-25T18:33:20.558552+00:00",
     "fresh_window_hours": 48,
     "future_retailers": [],
     "future_rows": [],
-    "newest_row": "2026-12-27T02:18:49.418374+00:00",
+    "newest_row": "2026-12-27T18:33:20.558552+00:00",
     "pairs_fresh": 254,
     "pairs_stale": 28,
     "pairs_total": 282,
@@ -144,109 +142,109 @@
     "stale_at_reporting_retailers": 28,
     "stalest": [
       {
-        "hours": 6290.4,
+        "hours": 6306.7,
         "plant": "sunny-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 6177.6,
+        "hours": 6193.9,
         "plant": "hameln-dwarf-fountain-grass",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 5747.3,
+        "hours": 5763.5,
         "plant": "miscanthus-morning-light",
         "retailer": "planting-tree"
       },
       {
-        "hours": 4330.8,
+        "hours": 4347.1,
         "plant": "bleeding-heart",
         "retailer": "proven-winners-direct"
       },
       {
-        "hours": 3086.3,
+        "hours": 3102.6,
         "plant": "encore-azalea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 3085.8,
+        "hours": 3102.1,
         "plant": "encore-azalea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 2602.8,
+        "hours": 2619.1,
         "plant": "fire-light-hydrangea",
         "retailer": "planting-tree"
       },
       {
-        "hours": 2064.7,
+        "hours": 2081.0,
         "plant": "sunny-knock-out-rose",
         "retailer": "planting-tree"
       },
       {
-        "hours": 1945.0,
+        "hours": 1961.3,
         "plant": "sweetbay-magnolia",
         "retailer": "nature-hills"
       },
       {
-        "hours": 1294.5,
+        "hours": 1310.7,
         "plant": "nandina-heavenly-bamboo",
         "retailer": "planting-tree"
       },
       {
-        "hours": 646.4,
+        "hours": 662.6,
         "plant": "bloomstruck-hydrangea",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 646.3,
+        "hours": 662.5,
         "plant": "echinacea-powwow-wild-berry",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 646.3,
+        "hours": 662.5,
         "plant": "vinca-minor",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 646.3,
+        "hours": 662.5,
         "plant": "sedum-angelina",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 646.2,
+        "hours": 662.5,
         "plant": "russian-sage",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 303.6,
+        "hours": 319.8,
         "plant": "coral-knock-out-rose",
         "retailer": "fast-growing-trees"
       },
       {
-        "hours": 239.5,
+        "hours": 255.8,
         "plant": "bartlett-pear-tree",
         "retailer": "spring-hill"
       },
       {
-        "hours": 239.5,
+        "hours": 255.8,
         "plant": "tamukeyama-japanese-maple",
         "retailer": "spring-hill"
       },
       {
-        "hours": 239.5,
+        "hours": 255.7,
         "plant": "double-knock-out-rose",
         "retailer": "spring-hill"
       },
       {
-        "hours": 239.5,
+        "hours": 255.7,
         "plant": "pink-knock-out-rose",
         "retailer": "spring-hill"
       }
     ],
     "undated_rows": 0
   },
-  "generated": "2026-12-27T02:22:54.608582+00:00",
+  "generated": "2026-12-27T18:38:33.412482+00:00",
   "notices": [
     "28 of 282 plant-retailer pairs are stale (>48h) at retailers that are otherwise reporting \u2014 probably discontinued products; they are excluded from every denominator below",
     "C_within_retailer_inversion: 1 new lead(s) for the weekly digest"
