@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T02:50:38.707294+00:00",
+  "timestamp": "2026-12-28T22:37:44.841863+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -57,8 +57,8 @@
           "5gal": 164.99
         },
         "fuji-apple-tree:nature-hills": {
-          "3gal": 139.99,
-          "2gal": 104.99
+          "2gal": 104.99,
+          "3gal": 139.99
         },
         "emerald-green-arborvitae:nature-hills": {
           "quart": 19.99,
@@ -1213,8 +1213,8 @@
       "5gal": 164.99
     },
     "fuji-apple-tree:nature-hills": {
-      "3gal": 139.99,
-      "2gal": 104.99
+      "2gal": 104.99,
+      "3gal": 139.99
     },
     "emerald-green-arborvitae:nature-hills": {
       "quart": 19.99,
