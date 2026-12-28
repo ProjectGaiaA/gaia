@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T18:34:28.305268+00:00",
+  "timestamp": "2026-12-28T02:50:38.707294+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -1120,15 +1120,52 @@
       "retailer_id": "stark-bros",
       "status": "completed",
       "products_expected": 8,
-      "products_found": 0,
-      "products_error": 8,
-      "prices_collected": 0,
+      "products_found": 8,
+      "products_error": 0,
+      "prices_collected": 20,
       "anomalies": [],
-      "price_records": {},
-      "health": "degraded"
+      "price_records": {
+        "honeycrisp-apple-tree:stark-bros": {
+          "dwarf-ez-start": 74.99,
+          "dwarf": 39.99,
+          "supreme": 49.99,
+          "semi-dwarf": 49.99
+        },
+        "bing-cherry-tree:stark-bros": {
+          "semi-dwarf": 59.99,
+          "supreme": 69.99
+        },
+        "elberta-peach-tree:stark-bros": {
+          "semi-dwarf": 49.99,
+          "supreme": 69.99
+        },
+        "bartlett-pear-tree:stark-bros": {
+          "dwarf-ez-start": 74.99,
+          "dwarf": 49.99,
+          "supreme": 59.99,
+          "semi-dwarf-ez-start": 64.99,
+          "semi-dwarf": 39.99,
+          "supreme-ez-start": 75.99,
+          "standard-ez-start": 64.99,
+          "standard": 49.99
+        },
+        "double-knock-out-rose:stark-bros": {
+          "default": 15.99
+        },
+        "duke-blueberry:stark-bros": {
+          "default": 25.99
+        },
+        "patriot-blueberry:stark-bros": {
+          "default": 27.99
+        },
+        "pink-lemonade-blueberry:stark-bros": {
+          "default": 37.99
+        }
+      },
+      "health": "healthy"
     }
   ],
-  "total_prices_collected": 589,
+  "total_prices_collected": 609,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -2156,12 +2193,47 @@
     },
     "double-knock-out-rose:great-garden-plants": {
       "quart": 24.99
+    },
+    "honeycrisp-apple-tree:stark-bros": {
+      "dwarf-ez-start": 74.99,
+      "dwarf": 39.99,
+      "supreme": 49.99,
+      "semi-dwarf": 49.99
+    },
+    "bing-cherry-tree:stark-bros": {
+      "semi-dwarf": 59.99,
+      "supreme": 69.99
+    },
+    "elberta-peach-tree:stark-bros": {
+      "semi-dwarf": 49.99,
+      "supreme": 69.99
+    },
+    "bartlett-pear-tree:stark-bros": {
+      "dwarf-ez-start": 74.99,
+      "dwarf": 49.99,
+      "supreme": 59.99,
+      "semi-dwarf-ez-start": 64.99,
+      "semi-dwarf": 39.99,
+      "supreme-ez-start": 75.99,
+      "standard-ez-start": 64.99,
+      "standard": 49.99
+    },
+    "double-knock-out-rose:stark-bros": {
+      "default": 15.99
+    },
+    "duke-blueberry:stark-bros": {
+      "default": 25.99
+    },
+    "patriot-blueberry:stark-bros": {
+      "default": 27.99
+    },
+    "pink-lemonade-blueberry:stark-bros": {
+      "default": 37.99
     }
   },
   "degraded_retailers": [
     "spring-hill",
-    "fast-growing-trees",
-    "stark-bros"
+    "fast-growing-trees"
   ],
   "pipeline_status": "degraded"
 }
