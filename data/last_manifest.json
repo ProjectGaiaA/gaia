@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T22:37:44.841863+00:00",
+  "timestamp": "2026-12-29T05:12:18.397458+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -889,11 +889,11 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 56,
-      "products_no_sizes": 24,
-      "products_regional": 24,
+      "products_found": 55,
+      "products_no_sizes": 23,
+      "products_regional": 23,
       "products_priced": 32,
-      "products_error": 11,
+      "products_error": 12,
       "prices_collected": 57,
       "anomalies": [],
       "price_records": {
