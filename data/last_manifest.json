@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T19:49:25.060279+00:00",
+  "timestamp": "2026-12-30T03:23:58.542864+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -794,10 +794,7 @@
       "products_priced": 23,
       "products_error": 14,
       "prices_collected": 40,
-      "anomalies": [
-        "ANOMALY: emerald-green-arborvitae at spring-hill tier=1-2ft: $24.99 -> $39.99 (60% change)",
-        "ANOMALY: green-giant-arborvitae at spring-hill tier=1-2ft: $19.99 -> $34.99 (75% change)"
-      ],
+      "anomalies": [],
       "price_records": {
         "limelight-hydrangea:spring-hill": {
           "jumbo-bareroot": 74.99,
@@ -892,12 +889,12 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 55,
-      "products_no_sizes": 22,
-      "products_regional": 22,
-      "products_priced": 33,
-      "products_error": 12,
-      "prices_collected": 51,
+      "products_found": 56,
+      "products_no_sizes": 24,
+      "products_regional": 24,
+      "products_priced": 32,
+      "products_error": 11,
+      "prices_collected": 53,
       "anomalies": [],
       "price_records": {
         "limelight-hydrangea:fast-growing-trees": {
@@ -945,10 +942,10 @@
           "default": 63.95
         },
         "pink-lemonade-blueberry:fast-growing-trees": {
-          "2gal": 51.95
-        },
-        "sunshine-blue-blueberry:fast-growing-trees": {
-          "2gal": 34.95
+          "4inch": 36.95,
+          "quart": 37.95,
+          "1gal": 48.95,
+          "2gal": 48.95
         },
         "dogwood-tree:fast-growing-trees": {
           "default": 154.95
@@ -1164,12 +1161,9 @@
       "health": "healthy"
     }
   ],
-  "total_prices_collected": 603,
-  "total_anomalies": 2,
-  "anomalies": [
-    "ANOMALY: emerald-green-arborvitae at spring-hill tier=1-2ft: $24.99 -> $39.99 (60% change)",
-    "ANOMALY: green-giant-arborvitae at spring-hill tier=1-2ft: $19.99 -> $34.99 (75% change)"
-  ],
+  "total_prices_collected": 605,
+  "total_anomalies": 0,
+  "anomalies": [],
   "prices": {
     "limelight-hydrangea:nature-hills": {
       "quart": 26.99
@@ -2055,10 +2049,10 @@
       "default": 63.95
     },
     "pink-lemonade-blueberry:fast-growing-trees": {
-      "2gal": 51.95
-    },
-    "sunshine-blue-blueberry:fast-growing-trees": {
-      "2gal": 34.95
+      "4inch": 36.95,
+      "quart": 37.95,
+      "1gal": 48.95,
+      "2gal": 48.95
     },
     "dogwood-tree:fast-growing-trees": {
       "default": 154.95
