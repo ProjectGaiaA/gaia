@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T19:33:45.702491+00:00",
+  "timestamp": "2026-12-31T03:10:05.517108+00:00",
   "retailers": [
     {
       "retailer_id": "nature-hills",
@@ -889,11 +889,11 @@
       "retailer_id": "fast-growing-trees",
       "status": "completed",
       "products_expected": 67,
-      "products_found": 54,
-      "products_no_sizes": 23,
-      "products_regional": 23,
+      "products_found": 55,
+      "products_no_sizes": 24,
+      "products_regional": 24,
       "products_priced": 31,
-      "products_error": 13,
+      "products_error": 12,
       "prices_collected": 56,
       "anomalies": [],
       "price_records": {
@@ -940,7 +940,7 @@
           "1gal": 51.95
         },
         "duke-blueberry:fast-growing-trees": {
-          "default": 63.95
+          "1gal": 63.95
         },
         "pink-lemonade-blueberry:fast-growing-trees": {
           "4inch": 36.95,
@@ -2048,7 +2048,7 @@
       "1gal": 51.95
     },
     "duke-blueberry:fast-growing-trees": {
-      "default": 63.95
+      "1gal": 63.95
     },
     "pink-lemonade-blueberry:fast-growing-trees": {
       "4inch": 36.95,
